@@ -6,9 +6,9 @@
     <title>Mengruo Wang</title>
     <meta
       name="description"
-      content="Mengruo Wang, artist and practice-based researcher."
+      content="Mengruo Wang is an artist and designer working across materials, images and interaction."
     >
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20260907-2">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
   </head>
   <body class="landing-page">
@@ -16,6 +16,7 @@
       <a class="landing-brand" href="index.html" aria-current="page">Mengruo Wang</a>
       <nav class="landing-nav">
         <a href="works.html">Works</a>
+        <a href="practice-learning.html">Practice &amp; Learning</a>
         <a href="about.html">About</a>
       </nav>
     </header>
@@ -24,11 +25,11 @@
       <div class="landing-light" aria-hidden="true"></div>
       <section class="landing-copy" aria-labelledby="home-title">
         <h1 id="home-title">MENGRUO WANG</h1>
-        <p class="landing-role">Practice-based artist and researcher</p>
+        <p class="landing-role">Artist and Designer</p>
         <p class="landing-statement">
-          Working across artist books, material traces, embodied writing, and
-          perceptual systems, exploring how memory, space, and interfaces are
-          transformed into contemporary artistic forms.
+          I am an artist and designer working across materials, images and interaction.
+          My practice includes making artworks, developing interactive experiments,
+          and teaching and mentoring in art and design.
         </p>
         <a class="landing-enter" href="works.html">Enter selected works <span aria-hidden="true">→</span></a>
       </section>
@@ -44,12 +45,18 @@
         window.addEventListener(
           "pointermove",
           (event) => {
-            root.style.setProperty("--mx", (event.clientX / window.innerWidth).toFixed(3));
-            root.style.setProperty("--my", (event.clientY / window.innerHeight).toFixed(3));
+            const x = event.clientX / window.innerWidth;
+            const y = event.clientY / window.innerHeight;
+
+            root.style.setProperty("--mx", x.toFixed(3));
+            root.style.setProperty("--my", y.toFixed(3));
+            root.style.setProperty("--copy-x", `${((x - 0.5) * 3).toFixed(2)}px`);
+            root.style.setProperty("--copy-y", `${((y - 0.5) * 2).toFixed(2)}px`);
           },
           { passive: true }
         );
       }
     </script>
+    <script src="language.js?v=20260907-2"></script>
   </body>
 </html>

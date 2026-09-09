@@ -1,11 +1,13 @@
 (() => {
   const skinOfWritingTranslations = location.pathname.endsWith("/projects/skin-of-writing.html") ? {
+    "Mengruo Wang": "王梦若",
     "Skin of Writing — Mengruo Wang": "《皮相 / 笔象》— 王梦若",
     "Skin of Writing": "皮相 / 笔象",
     "Embodied Writing as Material Trace": "身体书写如何成为材料痕迹",
     "Artistic Research / Material + Computational Study": "艺术研究 / 材料实践与计算性阅读",
     "2025–present / 31.5 × 16 cm": "2025年至今 / 31.5 × 16 cm",
     "A research project in two linked experiments: a hand-bound artist book developed from calligraphy learning, and a computational study of what static traces reveal or conceal about embodied writing.": "研究由两个彼此衔接的实验构成：第一部分把书法学习中被丢弃的练习纸重新组织为一本手工书；第二部分追问，当书写只剩下一张静态图像时，机器能读到什么，又会遮蔽哪些身体动作。",
+    "31.5 × 16 cm": "31.5 × 16 cm",
     "Experiment / 01": "实验 / 01",
     "Experiment / 02": "实验 / 02",
     "The Book": "书与身体痕迹",
@@ -15,8 +17,10 @@
     "Threshold · Skeleton · Temporal evidence": "阈值分割 · 骨架化 · 时间证据",
     "Pilot in development": "实验推进中",
     "Material Translation": "材料如何保留身体动作",
+    "Back to Works": "返回作品",
     "Skin of Writing grew from a calligraphy practice begun in 2025. After pausing for two to three months, I returned to the brush and found that movements I could no longer fully explain were still present in my hand. The mind had forgotten parts of the instruction, but the body remembered how to begin, turn, press, lift, and move at speed.": "《皮相 / 笔象》起于我在2025年开始的书法练习。停笔两三个月后重新拿起毛笔，我发现许多已经无法用语言完整复述的动作仍留在手里：如何起笔、转锋、按下、提起，以及怎样在稳定中保持速度。意识忘记了部分规则，身体却仍记得进入书写的方式。",
     "I began to reconsider the discarded sheets produced during learning. Their repetitions, mistakes, corrections, and changes in pressure recorded not simply what I had written, but how the body had learned. By cutting, enlarging, layering, and reassembling these materials, writing shifted from language into line, density, texture, and surface.": "因此，我重新看待学习过程中原本会被丢弃的练习纸。重复、失误、修正与压力变化，记录的不只是写了什么，也记录身体如何逐渐学会书写。经过切割、放大、叠置和重组，文字不再只被当作语言阅读，而成为线、密度、肌理与表面。",
+    "After interruption, the hand was able to recover timing, wrist relation, and pressure transitions before language could recover them as clear instructions. This shift from “I remember by saying it” to “the body remembers in action” is the core turn of the study.": "停笔之后，手先于语言恢复了节奏、腕力关系和提按变化；语言却还没来得及完整恢复说明。也正是在这条线上，项目从“我靠说出来的记忆”转向“身体在行动中记得”。",
     "2025–present": "2025年至今",
     "Ink, calligraphy practice paper, handmade paper, calligraphy fragments, tracing paper, hand binding": "墨、书法练习纸、手工纸、书写残片、硫酸纸与手工装订",
     "Artist book / hand-bound book object": "艺术家书 / 手工装订书籍物件",
@@ -57,6 +61,7 @@
     "Silent": "无声",
     "Book Documentation / 05": "书籍记录 / 05",
     "Making Process": "材料生成过程",
+    "Why Machine and Video are Used": "为何引入机器与影像",
     "A computational extension of": "作为《",
     ": static traces are read as pixels and geometry, then checked against moving-image evidence and the artist’s embodied account.": "》的计算性延伸：机器先把静态痕迹读取为像素与几何结构，再用动作录像和艺术家的身体自述检验这种读取遗漏了什么。",
     "Research Question / Computational Translation": "研究问题 / 从身体动作到计算描述",
@@ -84,6 +89,7 @@
     "Reading guide": "阅读提示",
     "How to read these images": "这些机器图像应该怎样读",
     "The system does not recognise calligraphy, intention, or bodily memory. It only describes relationships between pixels.": "系统并不认识书法，也不知道意图或身体记忆；它只能描述像素之间的关系。",
+    "This geometric reader describes relationships between pixels; it is not an aesthetic model. A trained vision model may learn to call a trace heavy or rigid, but that remains a judgement about appearance—not proof of how the trace was made.": "这里使用的是几何读取器：它描述像素关系，并不是书法审美模型。经过训练的视觉模型可以学习把一道墨迹判断为“重”或“僵”，但这仍是对最终外观的判断，不能据此证明墨迹是怎样写成的。",
     "Black": "黑色",
     "Original ink trace": "原始墨迹",
     "Blue": "蓝色",
@@ -93,7 +99,7 @@
     "Square": "方框",
     "Detected junction": "检测到的交点",
     "Pilot Case 01 / zhi": "试验案例 01 / 之",
-    "A line can look hesitant without having been written hesitantly.": "线条看起来迟疑，不代表书写时真的迟疑。",
+    "A line can look hesitant without having been written hesitantly.": "机器看见的断点，并不能证明隶书行笔中的提按、转折真的发生了迟疑。",
     "Source": "材料来源",
     "Self-written": "艺术家本人书写的",
     "clerical-script practice; studying": "隶书临习；重点体会",
@@ -109,9 +115,9 @@
     "Original scan": "原始扫描",
     "Composite machine reading": "机器复合读图",
     "Machine / M": "机器读数 / M",
-    "The blue centreline preserves direction and connection after the changing weight of the brush has been removed.": "蓝色中心线保留了方向与连接关系，却删除了毛笔书写中不断变化的重量。",
+    "The blue centreline preserves direction and connection after the changing weight of the brush has been removed.": "蓝色中心线保留了方向与连接，却把隶书行笔中由提、按、转锋形成的轻重变化删除了。",
     "Body / B": "身体记忆 / B",
-    "The lower sweep is remembered as a quick, continuous movement within a longer sequence of writing.": "身体记得下方长笔画是整个书写序列中一次快速而连续的运动。",
+    "The lower sweep is remembered as a quick, continuous movement within a longer sequence of writing.": "身体记得下方舒展的长笔画是在连续临写中顺势写出的；它虽然边缘起伏，却不是反复试探出来的。",
     "Error / E": "解释偏差 / E",
     "A detected endpoint describes image geometry; it does not prove that the hand stopped or hesitated there.": "端点只能说明图像在此处中断，不能证明手真的在这里停顿或犹豫。",
     "Threshold": "阈值图",
@@ -123,11 +129,12 @@
     "practice. The movement was quick, with almost no pause. The character felt light and structurally floating; after writing, I felt it lacked the weight of the original stele.": "时写下的。动作很快，几乎没有停顿。完成后我觉得这个字偏轻，结构有些飘，没有原碑那种沉着的重量。",
     "Machine / Static account": "机器 / 静态痕迹描述",
     "The scan becomes 41,400 foreground pixels and a 1,457-pixel centreline, producing 19 endpoint clusters and 5 junction clusters. These are geometric features—not records of stroke order, speed, or hesitation.": "扫描图被换算为41,400个前景像素和一条1,457像素长的中心骨架，并产生19组端点与5组交点。这些数字描述的是图像几何，不是笔顺、速度或迟疑的记录。",
+    "After thresholding and skeletonisation, the image produces 19 endpoint clusters and 5 junction clusters. Foreground and skeleton pixel totals remain in the method metadata because they vary with crop, resolution, and threshold; they are not treated as calligraphic findings.": "经过阈值分割与骨架化，这张图产生19组端点和5组交点。前景像素与骨架长度仍保留在方法元数据中，但它们会随裁切、分辨率和阈值改变，因此不被当作书法结论。",
     "Error annotation / 01": "解释偏差 / 01",
-    "Fragmentation is not hesitation.": "图像断裂，不等于动作迟疑。",
-    "An irregular edge or detected endpoint may suggest interruption to a machine, while the remembered action was rapid and continuous.": "不规则边缘或端点会让机器把痕迹描述为中断，但身体记得的却是一次快速、连续的书写。",
+    "Fragmentation is not hesitation.": "图像断裂，不等于笔势迟疑。",
+    "An irregular edge or detected endpoint may suggest interruption to a machine, while the remembered action was rapid and continuous.": "毛笔的提按、转锋与纸面吸墨都会留下不规则边缘；机器可以把它们标成端点，身体经验却说明这次行笔快速而连续。",
     "Pilot Case 02 / Control": "试验案例 02 / 控笔",
-    "A complex topology can come from one continuous exercise.": "复杂的图像拓扑，也可能来自一个连续而单纯的动作。",
+    "A complex topology can come from one continuous exercise.": "盘蚊香的一次连续圆转，会在机器图里变成数百个交点。",
     "Self-drawn continuous spiral—or “mosquito coil”—brush-control exercise": "艺术家本人完成的连续螺旋控笔练习，也就是书法训练中的“盘蚊香”",
     "Aim": "练习目标",
     "Equal spacing, circular movement, repetition, and control of turning strokes": "在重复圆转中保持间距，并训练转锋以及撇、捺等弧线动作的控制",
@@ -141,9 +148,12 @@
     "na": "捺",
     ".": "。",
     "The accumulated image becomes 329,201 foreground pixels and a 27,468-pixel skeleton, producing 85 endpoint clusters and 929 junction clusters.": "累积后的图像被换算为329,201个前景像素和27,468像素长的中心骨架，并产生85组端点与929组交点。",
+    "Dense overlap": "密集重叠",
+    "junction-rich image topology": "交点密集的图像拓扑",
+    "The dense overlaps produce 85 endpoint clusters and 929 junction clusters after thresholding and skeletonisation. The count describes this particular crop and processing setup; it does not count bodily decisions or interruptions.": "密集重叠经过阈值分割和骨架化后，产生85组端点与929组交点。这个数字只描述当前裁切与处理条件下的图像结构，并不是身体作出929次决定或发生929次中断。",
     "Error annotation / 02": "解释偏差 / 02",
-    "Complex topology is not complex action.": "复杂拓扑，不等于复杂动作。",
-    "The machine reads overlaps as hundreds of structural events, while the exercise was experienced as sustained repetition and continuous control.": "机器把重叠读取为数百个结构事件，但身体经历的其实是持续重复与连续控笔。",
+    "Complex topology is not complex action.": "交点很多，不等于身体反复中断。",
+    "The machine reads overlaps as hundreds of structural events, while the exercise was experienced as sustained repetition and continuous control.": "盘蚊香训练的是在一圈接一圈的圆转中保持腕、锋与间距的控制。机器把墨迹重叠读取为数百个结构事件，却读不到动作始终沿着同一股势连续推进。",
     "Evidence Extension / Moving Image": "证据扩展 / 动作录像",
     "The finished character hides the order in which it was made.": "完成后的字，遮蔽了它被写出的时间顺序。",
     "Three fixed overhead recordings of the same character, written by the artist": "艺术家书写同一个字的三次固定俯拍录像",
@@ -154,10 +164,11 @@
     "Shows density, edge, overlap, and the completed shape—but collapses every action into one surface.": "它能显示密度、边缘、重叠与最终形态，却把所有先后发生的动作压平在同一个表面上。",
     "02 / Video": "02 / 动作录像",
     "Restores visible time": "补回肉眼可见的时间",
+    "Temporal record": "时间记录",
     "Shows sequence, duration, brush lift, repositioning, and whether the hand returns to an earlier mark.": "它能显示笔画顺序、持续时间、提笔、重新定位，以及手是否回到已经写过的位置。",
-    "03 / Artist": "03 / 艺术家自述",
-    "Names bodily experience": "说出动作内部的身体感受",
-    "Intention, felt pressure, confidence, and hesitation still require the writer’s own account.": "意图、压力感、笃定或迟疑，仍然只能由书写者本人说明。",
+    "03 / Artist": "03 / 书写者的身体账户",
+    "Names bodily experience": "说明停顿在身体里意味着什么",
+    "Intention, felt pressure, confidence, and hesitation still require the writer’s own account.": "录像可以证明手何时移动或停下，但这次停顿在书写身体里意味着什么，仍然只能由书写者本人说明。",
     "Take A": "书写 A",
     "Take B": "书写 B",
     "Take C": "书写 C",
@@ -166,7 +177,7 @@
     "41.6 sec": "41.6 秒",
     "Aim / hover": "对位 / 悬笔",
     "Successive strokes": "连续落笔",
-    "Longer spacing between strokes": "人为拉开笔画间隔",
+    "Longer spacing between strokes": "按外部指令强制停住再继续",
     "Main form becomes visible": "主体已经完成",
     "Return / rework": "回笔 / 重描",
     "Final lift": "最终提笔",
@@ -181,15 +192,15 @@
     "11 endpoint clusters / 3 junction clusters": "11组端点 / 3组交点",
     "9 endpoint clusters / 5 junction clusters": "9组端点 / 5组交点",
     "Shortest take; no post-completion return": "用时最短；主体完成后没有回笔",
-    "Deliberately spaced pauses between strokes": "笔画之间被人为要求停顿",
+    "Deliberately spaced pauses between strokes": "按外部指令在笔画之间强制停住",
     "Main form followed by repeated return and rework": "主体完成后多次回笔并重新描画",
     "Artist / embodied account": "艺术家 / 身体经验",
     "In normal writing I would actually be faster. Calligraphy requires": "A / 定而快：如果按我平常的方式写，其实还会更快。书法要求的是",
     "ding": "「定」",
     "—a settled, decisive state—rather than manufactured hesitation.": "——在稳定中果断落笔，而不是人为制造出来的迟疑。",
-    "This take was broadly okay, but calligraphy has": "B / 气口被打断：这一遍整体还可以，但书法里有",
+    "This take was broadly okay, but calligraphy has": "B / 强制停顿使气脉断开：这一遍字形看起来还可以，但书法中的",
     "qi kou": "「气口」",
-    "—a breathing opening within continuity. When I was deliberately told to pause, the movement caught instead of breathing.": "——它是连续运动里自然发生的呼吸开口。被刻意要求停顿以后，动作不是在呼吸，而是被卡住了。",
+    "—a breathing opening within continuity. When I was deliberately told to pause, the movement caught instead of breathing.": "并不是把动作切断，而是气与势在连续行进中的自然转换。外部指令让我强行停住以后，气已经断了；后面的动作更像重新起笔，而不是顺势接下去。",
     "Calligraphy is not normally written by repeatedly tracing over a stroke. Retracing made the whole character heavy, rigid, and lifeless.": "C / 重描后重而死：书法不会靠反复描一笔来完成。重新描画让整个字变得很重、很僵，也失去了原来的气。",
     "The final traces are cropped from the last clear video frames, not controlled scans. Machine counts describe pixel geometry only; they do not measure": "这里的最终痕迹截取自录像最后一个清晰画面，并非标准化扫描。机器计数只描述像素几何，无法测量",
     ", composure, or calligraphic weight.": "、书写时的定，以及书法中的轻重与活气。",
@@ -202,8 +213,8 @@
     "Return again": "再次回笔",
     "Final state": "最终状态",
     "Error annotation / 03": "解释偏差 / 03",
-    "Visible stillness is not felt hesitation.": "看得见的停顿，不等于身体感到迟疑。",
-    "Video can locate a pause or return, but it cannot determine whether the writer was uncertain, adjusting pressure, recalling instruction, or simply preparing the next stroke.": "录像能定位停顿和回笔，却无法判断书写者是在犹豫、调节压力、回想要领，还是仅仅在为下一笔做准备。",
+    "Visible stillness is not felt hesitation.": "机器看见手停了，不等于它知道气断了。",
+    "Video can locate a pause or return, but it cannot determine whether the writer was uncertain, adjusting pressure, recalling instruction, or simply preparing the next stroke.": "录像能够定位手什么时候停下、什么时候重新启动；但它不能仅凭画面判断这是自然换势、主动调整，还是像 B 一样由外部指令造成的气脉断裂。",
     "Comparative finding": "比较结论",
     "Three cases, one recurring interpretive failure": "三个案例反复暴露出同一种解释错误",
     "Case": "案例",
@@ -226,7 +237,7 @@
     "9–11 endpoint clusters": "9–11组端点",
     "Static chronology unavailable": "静态图无法提供动作先后",
     "A: settled and fast": "A：定而快",
-    "B: imposed pause disrupts": "B：人为停顿打断",
+    "B: imposed pause disrupts": "B：强制停顿，气脉被截断",
     "C: retracing feels heavy and lifeless": "C：重描后重而死",
     "Pixel geometry is not calligraphic vitality": "像素几何不是书法的气与生命感",
     "Observed": "可以观察",
@@ -235,13 +246,198 @@
     "Inferred": "只能推测",
     "What can only be proposed": "机器最多能够提出什么",
     "Possible pressure change, overlap, correction, accumulation, and deviation.": "可能发生的压力变化、重叠、修正、累积与偏移。",
+    "Requires context": "需要图像之外的语境",
+    "What pixels alone cannot establish": "仅凭像素无法确立什么",
+    "The action that caused a visual quality, felt": "造成某种视觉特征的具体动作、身体感到的",
+    ", intention, composure, or why the writer experiences a character as alive, heavy, or rigid.": "、书写意图、定，以及书写者为何把一个字体验为有生气、沉重或僵硬。",
     "Unavailable": "无法获得",
     "What pixels cannot supply": "像素永远无法直接提供什么",
     "Felt": "身体感到的",
-    ", intention, composure, why a pause occurred, or why a character feels alive, heavy, or rigid.": "、书写意图、定，以及为什么会停顿，或一个字为什么显得有气、沉重或僵硬。",
+    ", intention, composure, why a pause occurred, or why a character feels alive, heavy, or rigid.": "、书写意图、定，以及一次停顿为何会成为气脉断裂，或一个字为什么显得有气、沉重或僵硬。",
     "Current phase": "当前阶段",
     "Pilot Cases 01–03 / static and moving-image evidence documented": "试验案例01–03已完成：静态机器图、动作录像与身体自述均已记录",
     "All Works →": "全部作品 →"
+  } : {};
+
+  const skinTemporalReaderTranslations = (
+    location.pathname.endsWith("/projects/skin-of-writing-temporal-reader.html") ||
+    location.pathname.endsWith("/projects/skin-of-writing.html")
+  ) ? {
+    "Mengruo Wang": "王梦若",
+    "Where the Flow Breaks — Skin of Writing": "《气断之处》— 皮相 / 笔象",
+    "Back to Skin of Writing": "返回《皮相 / 笔象》",
+    "Research Instrument / Working Prototype": "研究工具 / 工作原型",
+    "Where the Flow Breaks": "气断之处",
+    "Can an interface reveal the difference between measurable stillness and an embodied rupture in calligraphic flow—without asking computation to name": "这个界面能否让人看见：机器测到的“手停了”，与书写者感到的“气断了”并不是一回事——同时又不让计算系统替书法判断什么是",
+    "qi": "“气”",
+    "01 / Machine": "01 / 机器测量",
+    "Measures visible change": "记录看得见的运动变化",
+    "Video frames provide duration and a proxy for visible motion.": "录像可以提供时长，并以画面变化近似描述手是否仍在运动。",
+    "02 / Surface": "02 / 最终皮相",
+    "Retains the final trace": "留下动作完成后的痕迹",
+    "The completed character compresses the action into one material image.": "完成后的字把先后发生的身体动作压在同一层材料表面里。",
+    "03 / Writer": "03 / 书写者",
+    "Interprets the break": "说明这次停顿为何成为断气",
+    "Only the writer identifies the imposed halt as a rupture of continuing": "只有书写者能够说明：这次由外部指令造成的停止，为什么截断了原本继续向前的",
+    "A/B Temporal Reader": "A/B 书写时间阅读器",
+    "The same instruction produces different kinds of time.": "同一道指令，制造出两种不同的书写时间。",
+    "A / Natural continuity": "A / 定而快",
+    "B / Forced interruption": "B / 强制停顿断气",
+    "C / Deliberate retracing": "C / 完成后回笔描补",
+    "Take A / recorded action": "书写 A / 动作录像",
+    "Take B / recorded action": "书写 B / 动作录像",
+    "Take C / recorded action": "书写 C / 动作录像",
+    "00:00 / 00:33": "00:00 / 00:33",
+    "22.1 sec": "22.1 秒",
+    "32.7 sec": "32.7 秒",
+    "41.6 sec": "41.6 秒",
+    "Your browser does not support embedded video.": "当前浏览器无法播放这段录像。",
+    "Final surface": "最终皮相",
+    "Chronology unavailable": "动作先后已经消失",
+    "Current reading": "当前对照",
+    "Settled continuity": "定而能行",
+    "The hand remains composed while the movement continues. Being settled does not make the writing slow.": "这里的“定”不是把手定住，而是身体、腕与笔锋处在稳定关系中；正因为稳，行笔才可以果断而快。",
+    "Forced interruption": "强制停顿，气脉被截断",
+    "The instruction inserts stops into the writing sequence. Their bodily meaning is not contained in the final shape.": "外部指令把停顿硬插进原本连续的书写。最终字形也许留下了后果，却不包含这次中断在身体里的意义。",
+    "Visible frame change / observational proxy": "画面变化 / 仅作为可见运动的观察指标",
+    "Shaded intervals mark approximate low-motion regions observed in Take B. They locate visible stillness; they do not identify": "阴影标出 B 中大致可见的低运动区间。它们只能定位手何时接近静止，不能证明或识别",
+    "Take A is the baseline: visible motion continues without an externally imposed stop.": "A 是自然书写的对照：动作持续向前，没有外部指令强行要求停住。",
+    "Machine observation": "机器能够观察",
+    "Continuous visible change": "可见运动持续发生",
+    "The recording shows a shorter sequence with no instructed interruption between strokes.": "录像显示书写过程较短，笔画之间没有被外部指令强行截断。",
+    "Motion falls and resumes": "运动减弱，随后重新启动",
+    "The recording can locate intervals of reduced visible movement and subsequent restart.": "录像能够定位可见运动减弱、接近静止以及随后重新启动的区间。",
+    "Embodied account": "书写者的身体账户",
+    "The body is settled and therefore able to move decisively.": "身体先稳住与笔锋的关系，因此能够果断落笔、连续向前。",
+    "The writer describes this as ding: composure that supports continuity and speed.": "书写者把这种状态称为“定”：它不是迟缓或静止，而是让速度与控制能够同时发生的身体准备。",
+    "The imposed halt cuts the continuing flow of qi.": "外部命令造成的停顿，截断了笔画之间原本相承的气与势。",
+    "Continuing afterwards does not feel like breathing through a natural transition; it feels like beginning again.": "书法中的提笔、换向或笔画间空隙仍可能笔意相承；B 却被要求在气势仍应向前时强行停下，所以之后更像气断后重新起笔。",
+    "Interpretive gap": "机器与身体之间的解释距离",
+    "Composure cannot be inferred from speed alone.": "不能只靠速度判断身体是否处在“定”中。",
+    "A fast trace is not evidence of carelessness, just as a slow trace is not evidence of attention.": "写得快不等于草率，写得慢也不自动意味着专注。",
+    "Zero motion is not the same as broken qi.": "运动归零，不等于机器理解了“气断了”。",
+    "The system measures an event. The writer supplies its calligraphic and bodily meaning.": "系统测量到一个停止事件；只有书写者能够说明它在书法和身体经验中意味着什么。",
+    "Return after completion": "完成后回笔描补",
+    "After the main form is already visible, the brush returns to previously marked regions. The final trace collapses those visits into one dark surface.": "字的主体已经完成以后，毛笔又返回已有墨迹进行描补。最终痕迹把几次分开的动作压成一道更黑、更重的表面。",
+    "Previously marked regions are revisited": "毛笔重新进入已经写过的位置",
+    "Video can locate spatial return after completion. Static density alone cannot show whether darkness came from pressure, ink spread, or repeated passage.": "录像可以定位主体完成后的空间返回；但只看静态密度，无法判断墨色变深来自重压、洇墨，还是反复经过。",
+    "Retracing breaks the forward continuity expected in calligraphic writing.": "这里的回描不是一笔运行中的自然调锋，而是完成后返回描补；它把向前生成的笔势变成了对墨迹表面的修正。",
+    "For the writer, returning to completed strokes made the character heavy, rigid, and lifeless.": "对书写者而言，多次进入已经完成的笔画，会叠加墨色并改变原有轻重与节奏，使整个字显得沉重、僵硬而失去生气。",
+    "Detected return is not the same as knowing why return is taboo.": "检测到“返回”，不等于机器理解完成后描补为何破坏这次书写的一次性与笔势。",
+    "The system can describe a revisit. The writer supplies its calligraphic consequence and value.": "系统只能描述毛笔再次进入同一区域；这次返回在书法中是自然调锋还是完成后描补，以及它如何改变字的气与重量，仍需由书写者解释。",
+    "The shaded interval marks the verified return-and-rework period after the main form was already visible. It describes chronology, not calligraphic judgement.": "阴影标出字的主体已经完成之后，经过录像核实的返回与重描区间。它描述动作先后，不替书法作价值判断。",
+    "01 / Static Surface Reading": "01 / 静态皮相读取",
+    "What can a machine describe after bodily time has become a finished surface?": "当提、按、转锋与行笔次序都被压进最终墨迹，机器还能读到什么？",
+    "Two verified practice traces establish the first limit: image geometry can describe fragmentation, overlap, and topology, but it cannot reconstruct the continuity of the writing body.": "“之”的边缘来自隶书行笔中的轻重变化，盘蚊香的密集交叠来自连续圆转。两例先说明同一边界：图像几何能描述断裂、重叠与拓扑，却无法重建笔势怎样在身体中连续发生。",
+    "02 / Temporal Intervention": "02 / 时间干预",
+    "Continuity, interruption, and return": "笔势的延续、中断与回返",
+    "Conditions": "三种条件",
+    "A / natural continuity · B / imposed stop · C / deliberate retracing": "A / 定而能行 · B / 强制停顿断气 · C / 完成后回笔描补",
+    "A static trace cannot verify how the hand moved through time.": "只看完成后的字，无法判断笔势是怎样延续、断开或返回的。",
+    "The study therefore turns from finished geometry to recorded action: A continues, B is forced to stop, and C returns to an already completed trace.": "因此，研究从最终字形转向动作录像：A 在身体稳定中连续行笔，B 被外部命令强行截断气势，C 则在字形完成后返回已有墨迹描补。",
+    "Calligraphic context": "书法语境",
+    "Three terms needed before reading A, B, and C": "理解 A、B、C 之前，先说明三个书法概念",
+    "These terms are used from the artist's training and embodied account. They guide the comparison without asking the machine to judge calligraphy.": "以下解释来自艺术家的临习经验与身体自述，用来说明这三次书写为何不同；它们不是让机器替书法判断好坏，也不把不同书体简化成同一套绝对规则。",
+    "Ding / settled readiness": "定 / 稳定而能行",
+    "Ding does not mean holding the hand still. A composed relation between body, wrist, and brush makes decisive movement possible.": "“定”不是把手定住不动，而是身体、手腕与笔锋进入稳定关系；正因为稳，运笔才可以果断而快。",
+    "Qi / carried continuity": "气 / 笔意相承的连续",
+    "A lift, turn, or space between strokes may still carry momentum forward. An externally imposed halt can cut that continuity.": "书法中的提笔、转锋或笔画间空隙，不等于气已经断了，笔意仍可前后相承；外部命令造成的停顿，却可能在势仍应向前时把它截断。",
+    "Retracing after completion": "完成后回描 / 从行笔变成描补",
+    "Retracing here is not adjustment within an unfolding stroke. It means returning to completed ink and turning forward formation into surface repair.": "这里的回描不是一笔运行中的自然调锋，而是笔画或字形已经完成后，再返回已有墨迹描补；它把向前生成的笔势变成对表面的修正与累积。",
+    "Video and image processing can locate motion, stillness, density, and spatial return.": "录像与图像处理可以定位手何时仍在运动、何时接近静止、墨迹在哪里变深，以及笔锋是否返回旧有区域；这些都是可见事件，不等于笔势本身。",
+    "The completed character collapses continuing, stopping, and returning into one material image.": "完成后的字把连续行笔、强制停顿与完成后回描压在同一层墨迹里；只看深浅和轮廓，三种时间关系可能被混在一起。",
+    "Interprets bodily consequence": "说明动作在身体里的后果",
+    "The writer distinguishes composure, broken": "书写者说明何为支持行笔的“定”、被外部停顿截断的",
+    ", and the taboo of retracing.": "与势，以及完成后回描为何会让一次生成变成表面描补。",
+    "A/B/C Temporal Reader": "A/B/C 书写时间阅读器",
+    "Three instructions produce three different relations to writing time.": "三种指令，使同一个字的笔势分别处在连续、被截断与完成后回返的关系中。",
+    "C / Verified Return Sequence": "C / 已核实的返回序列",
+    "Can a machine distinguish one weighted stroke from a trace accumulated through return?": "同样一道深重墨迹，机器能否分辨它是一次行笔写成，还是完成后返回描补、逐次累积而成？",
+    "By approximately 27.0 seconds, the main form is already visible. From about 28.0 seconds, the brush re-enters previously marked regions. Video can verify that return; only the writer can explain why retracing is taboo in calligraphic practice and why the result feels heavy, rigid, and lifeless.": "在这次书写中，笔画原本通过起笔、行笔与收束向前生成。约27秒时字的主体已经完成；从28秒开始，毛笔又返回已有墨迹。这里不是运笔中的自然调锋，而是完成后的描补：墨色被叠加，原有轻重与节奏也被改变。录像能核实“回去了”，但静态机器图无法判断深色来自重压、慢行、洇墨还是多次经过，更不能自行理解艺术家为何觉得结果重、僵、失去生气。",
+    "Temporal finding": "时间实验结论",
+    "A continues, B stops, and C returns.": "A 中的“定”支持连续行笔，B 的强制停止截断气势，C 在完成后返回描补。",
+    "Machine-readable events do not contain their calligraphic meaning: zero motion is not broken": "机器能够记录继续、停止与返回，却不能从事件本身读出书法意义：运动归零不自动等于",
+    ", and detected return is not knowledge of why retracing is taboo.": "已经断裂；检测到返回，也不等于理解完成后描补为何改变一次行笔的笔势、重量与生气。",
+    "03 / Evidence Boundary": "03 / 证据边界",
+    "Different events can collapse into similar finished surfaces": "不同的身体事件，会被压成相似的完成表面",
+    "Different actions can converge in similar static descriptions": "不同的书写动作，会在静态机器描述中变得相近",
+    "03 / A · B · C": "03 / A · B · C",
+    "A / B / C": "A / B / C",
+    "B: imposed stop breaks continuity": "B：气势仍应向前时，被外部指令强行截断",
+    "C: return accumulates inside the trace": "C：完成后回笔描补，多次动作累积在一道墨迹里",
+    "Measured event is not embodied meaning": "测量到事件，不等于理解身体意义",
+    "endpoints / junctions": "端点 / 交点",
+    "Similar static counts do not establish similar action": "静态计数相近，不等于书写动作相同",
+    "Data status.": "数据状态。",
+    "The A/B/C images are crops from final video frames, not controlled scans. Their near-matching feature counts are a pilot observation about what this geometric representation fails to separate—not statistical proof about calligraphic quality.": "A/B/C图像来自录像最终帧的裁切，并非控制条件一致的扫描图。三组相近的特征计数，只是一项试验观察：它显示这套几何表示没有清楚地区分三种动作，而不是关于书法质量的统计证明。",
+    "Verified trace": "核实痕迹来源",
+    "Authorship, learning stage, and source conditions": "确认书写者、学习阶段与材料条件",
+    "Static image description": "静态图像描述",
+    "Threshold, edge, skeleton, endpoint, and junction": "阈值、边缘、骨架、端点与交点",
+    "Temporal comparison": "时间条件比较",
+    "A continues · B stops · C returns": "A 定而能行 · B 强制停顿断气 · C 完成后回笔描补",
+    "Embodied interpretation": "身体意义解释",
+    "The writer distinguishes composure, broken qi, and retracing": "由书写者区分身体的“定”、气脉断裂与返回重描",
+    "Design principle": "设计原则",
+    "The interface does not ask the machine to judge calligraphic vitality. It keeps measurement, material trace, and embodied interpretation visibly separate.": "界面不要求机器判断一个字是否有气或有生命力，而是把机器测量、材料痕迹与书写者的身体解释清楚地区分开。"
+    ,
+    "Practice identity": "研究身份",
+    "From discarded sheets to writing memory": "从废弃纸稿到书写记忆",
+    "1) Initial turn": "1）起点转向",
+    "Discarded training sheets become the starting material": "废弃练习纸作为起点材料",
+    "The project starts from ordinary practice residues: repetition, correction, pressure changes, and incomplete attempts. The residue is not treated as waste but as data for memory.": "项目从普通练习残片出发：重复、修正、提按变化与未完成痕迹。它们不被当作废弃纸，而是身体记忆的线索。",
+    "Book pages are one way of giving these materials temporal endurance and making the traces legible again.": "制成书页，是让这些材料获得时间性并重新可读的一种方式。",
+    "2) Shift in the inquiry": "2）问题的转向",
+    "The return of embodied memory": "身体记忆的回返",
+    "After interruption, the hand was able to recover timing, wrist relation, and pressure transitions before language could recover them as clear instructions.": "停笔后，手先于语言恢复了节奏、腕力关系和提按变化。",
+    "This shift from “I remember by saying it” to “the body remembers in action” is the core turn of the study.": "从“我能说出来的记忆”转向“身体在行动中记得”的转变，是这个项目的核心转折。",
+    "3) Material translation": "3）材料转译",
+    "Ink, paper, sequence, and binding as evidence operations": "墨、纸、顺序与装订作为证据生成动作",
+    "Cutting, magnifying, layering, sequencing, and binding do not just display results; they transform how movement memory is made readable through material order.": "切纸、放大、叠层、排序与装订并非只是在展示结果，而是通过材料秩序重组运动记忆的可读方式。",
+    "The object is therefore an argument in paper, not only a narrative description.": "因此，作品本身成为一种“纸面的论证”，而不只是叙述文本。",
+    "4) Why machine and video are used": "4）为什么要用机器与录像",
+    "Temporal separation, not replacement": "分离时间关系，而非替代判断",
+    "Moving-image analysis and geometric reading are added after the object exists. They separate the final surface from the writing event and help mark what is not directly visible.": "动作影像分析与几何读取是在作品形成后加入的，用来把最终静态面向与书写事件分离，并标注不可直接看见的部分。",
+    "They remain tools for annotation, not the sole standard of artistic or calligraphic judgment.": "它们是标注与核对工具，而不是替代书法与艺术判断的唯一标准。",
+    "Current status": "当前阶段",
+    "Pilot scope:": "试验范围：",
+    "Book-making practice, static analysis, and temporal comparison are documented in this page": "本页已完整记录书籍实践、静态分析与时间对照实验",
+    "Book-making practice, static analysis, and temporal comparison are documented in this page.": "本页已完整记录书籍实践、静态分析与时间对照实验。",
+    "one artist, one character family, and three controlled temporal instructions.": "1 位艺术家、1 个字符家族、以及 3 条受控时间指令。",
+    "Evidence trail": "证据链",
+    "One documented chain: Take C in temporal sequence + static outcome": "一个可追溯链条：以 C 号书写为例（时间序列 + 静态终态）",
+    "Previous project / 03": "上一个项目 / 03",
+    "← Beijing Orders": "← 北京秩序",
+    "Project index": "作品索引",
+    "Input": "输入",
+    "Recorded writing event": "已录制书写事件",
+    "Take C was recorded in one continuous sequence. In this same sequence, the main form becomes visible around 27.01 s.": "C 号书写以一次连续记录完成；在同一段录像中，主体大约在 27.01 秒出现。",
+    "Return starts at approximately 28.01 s and continues through final states at 31.98–40.94 s.": "约 28.01 秒起出现回返，至 31.98–40.94 秒进入终态。",
+    "final frame": "最终画面",
+    "Machine step": "机器处理",
+    "Geometric extraction applied to the final frame": "对终态图像进行几何提取",
+    "The final frame is processed through threshold, edge, skeleton, and feature mapping to isolate endpoint and junction structure.": "终态图像经过阈值、边缘、骨架与特征映射处理，以提取端点和交点结构。",
+    "For this sample, the final structure reports 9 endpoint clusters and 5 junction clusters.": "该样本报告为 9 组端点、5 组交点。",
+    "Machine output": "机器输出",
+    "Static trace only, time lost": "仅为静态痕迹，时间关系已被压平",
+    "Geometry confirms a darker, overlapping area in the finished form and the return/rework event, but it is collapsed into the same endpoint/junction structure.": "几何结构显示了完成后的重叠更深区域与返回/重做痕迹，但最终都被压缩进同一类端点与交点结构。",
+    "This matches the case table entry used in <strong>Comparative finding 03</strong> as a proxy for visual convergence.": "与“比较结论 03”中关于三种书写的静态收敛现象一致。",
+    "This corresponds to the": "这对应",
+    "comparison row below, used as a pilot proxy for visual convergence.": "下方对比行，用作可视化收敛的试验参照。",
+    "Artist annotation": "作者标注",
+    "Body knowledge that remains outside the image": "图像之外的身体知识",
+    "The writer reads this trajectory as “return after completion” rather than one continuous formative stroke. That shift explains why the character is experienced as heavy and rigid.": "书写者将此次轨迹读作“完成后回笔描补”，而非一笔成势的连续生成，这也解释了为何最终字符被体验为沉重与僵硬。",
+    "Machine output cannot classify this as a failure of technique or a value judgment by itself.": "机器输出本身不能把它判定为技术失败，也不能给出价值性结论。",
+    "Conclusion": "结论",
+    "What is shown, and what is not": "可见什么，不可见什么",
+    "Shown in this pilot sample:": "在本次试验样本中可见：",
+    "Not established:": "尚未确证：",
+    "What this proves, and what it does not": "这能说明什么，不能说明什么",
+    "Proved:": "已验证：",
+    "Not proved:": "未验证：",
+    "the same final image surface can hide distinct temporal structures.": "同样的最终墨迹可隐藏不同的时间结构。",
+    "intention, pressure profile, or calligraphic quality ranking.": "意图、压力变化轨迹，或书法品质的高低排序。",
+    "A / B / C figures are from final-frame crops rather than matched scan controls. This is a pilot observation only: the representation exposes a specific limitation in separating temporal action, not a claim of statistical calligraphic quality.": "A / B / C 图像来自录像最终帧裁切而非受控扫描。该条目仅为一次试验观察，说明几何化表达在分离时间性书写行为方面有其局限，而非书法质量的统计性断言。"
   } : {};
 
   const invalidatedTicketsTranslations = location.pathname.endsWith("/projects/invalidated-tickets.html") ? {
@@ -349,6 +545,8 @@
   const translations = new Map(Object.entries({
     ...(window.mengruoAutoTranslations || {}),
     "Works": "作品",
+    "Practice & Learning": "实践与学习",
+    "& Learning": "与学习",
     "About": "关于",
     "Practice": "实践",
     "Profile": "个人简介",
@@ -361,6 +559,10 @@
     "Education": "教育经历",
     "Contact": "联系",
     "For correspondence": "联系与交流",
+    "Selected work": "精选作品",
+    "Book Publications": "书籍出版",
+    "Posts & Telecom Press · ISBN 978-7-115-56873-1 · Published in Chinese under the pen name Ruo": "人民邮电出版社 · ISBN 978-7-115-56873-1 · 以笔名“楉”用中文出版",
+    "Publishing House of Electronics Industry · ISBN 978-7-121-32744-5 · Published in Chinese under the pen name Ruo": "电子工业出版社 · ISBN 978-7-121-32744-5 · 以笔名“楉”用中文出版",
     "Email": "邮箱",
     "Location": "所在地",
     "Shenzhen / Hong Kong": "深圳 / 香港",
@@ -403,6 +605,70 @@
     "Skin of Writing →": "皮相 / 笔象 →",
     "After Use": "《使用之后》",
     "AFTER USE": "《使用之后》",
+    "COLLECTED COMMERCIAL PAPER / ARTWORKS AND ONGOING INQUIRY": "收集的商业纸本 / 艺术作品与持续研究",
+    "Umbrella practice · Working collections · 2026–": "整体实践 · 工作中的收藏 · 2026年至今",
+    "A broader practice developing contemporary works from collected packaging, wrappers, labels, tickets and related printed matter through comparison, grouping and remaking.": "一项较广的实践，通过比较、分组与重新制作，将收集的包装、包纸、标签、票券及相关印刷物发展为当代作品。",
+    "Scope and current direction": "范围与当前方向",
+    "After Use is the wider artistic exploration. It begins with commercial paper encountered through second-hand markets and personal collecting, without assuming that the materials belong to one period, one system or one recoverable history.": "《使用之后》是更广泛的艺术探索。它始于我在二手市场与个人收集中遇到的商业纸本，并不假定这些材料属于同一时期、同一系统或一段能够完整恢复的历史。",
+    "Within that wider practice, the current research proposal focuses more narrowly on commercial packaging, wrappers and paper labels. The Bureau of Invalidated Tickets is a distinct archive and interface subproject retained as an earlier experiment, rather than a name for the whole practice.": "在这项较广的实践中，当前研究提案较为聚焦于商业包装、包纸与纸质标签。《失效票证管理局》是一个独立的档案与界面子项目，作为较早的实验保留，而不是整项实践的名称。",
+    "Wider practice · current direction · artistic remaking": "较广实践 · 当前方向 · 艺术再制作",
+    "Bureau Archive": "管理局档案",
+    "Distinct subproject · records and working notes": "独立子项目 · 记录与工作笔记",
+    "The Bureau of Invalidated Tickets began as a distinct 2026 archive of tickets, vouchers and other printed matter found through street bookstalls, online markets and collector networks. It tested whether scanning and machine-assisted comparison could support material observation.": "《失效票证管理局》始于2026年对票券、凭证及其他印刷物的独立归档；材料来自街头书摊、网络市场与收藏者网络。它测试扫描与机器辅助比较能否支持材料观察。",
+    "This material remains available as a working record, not as a recovered historical taxonomy and not as the whole of After Use. The current research proposal works with a narrower set of commercial packaging, wrappers and paper labels, where source research and physical remaking guide the next stage.": "这些材料作为工作记录继续保留，但不是复原的历史分类，也不代表《使用之后》的全部。当前研究提案使用范围更窄的商业包装、包纸与纸质标签，由来源研究与实体再制作引导下一阶段。",
+    "Artist-directed concept, interaction and visual system · AI-assisted coding and prototyping": "艺术家主导的概念、交互与视觉系统 · AI辅助编程与原型制作",
+    "The book-making process and outputs from static and temporal processing are documented on this page.": "本页记录书籍制作过程，以及静态与时间性处理流程的运行结果。",
+    "Pilot scope: one artist, one character family, and three controlled temporal instructions. Interpretive analysis remains provisional and depends on the writer’s embodied account.": "试验范围：一位艺术家、一个文字系列与三组受控时间指令。解释性分析仍为暂定，并依赖书写者的身体经验陈述。",
+
+    "Artist and Designer": "艺术家与设计师",
+    "I am an artist and designer working across materials, images and interaction. My practice includes making artworks, developing interactive experiments, and teaching and mentoring in art and design.": "我是一名艺术家与设计师，实践横跨材料、图像与互动。我从事艺术创作、互动实验，也参与艺术与设计教学及项目指导。",
+    "I am an artist and designer based in Shenzhen and Hong Kong. My work moves across drawing, collected printed matter, artists’ books and interactive forms. I use materials, images, page structures and digital tools to explore different ways of reading, handling and participating in a work.": "我是一名常驻深圳与香港的艺术家和设计师。我的创作横跨绘画、收集的印刷物、艺术家书与互动形式。我运用材料、图像、页面结构和数字工具，探索阅读、拿取与参与作品的不同方式。",
+    "Alongside my own practice, I have worked in art and design teaching, project mentoring and educational programme development. These experiences have shaped my interest in how people explore possibilities, respond to feedback and develop their own judgements. I am also interested in how teaching can support initiative and experimentation while leaving room for learners to take a project in an unexpected direction.": "在个人实践之外，我也从事艺术与设计教学、项目指导及教育课程开发。这些经历促使我关注人们如何探索可能性、回应反馈并形成自己的判断。我也在思考教学如何支持主动性与实验，同时为学习者将项目带往意外方向保留空间。",
+    "My current projects include investigations of collected commercial papers, books made from traces of writing, and interactive digital works. Physical making and digital experimentation play different roles across these projects. I document what I make, the decisions involved and the questions that remain open.": "我目前的项目包括对收集所得商业纸本的研究、由书写痕迹构成的书，以及互动数字作品。实体制作与数字实验在这些项目中承担不同角色。我记录所制作的作品、其中的决策，以及仍然开放的问题。",
+    "AFTER USE · material sorting in process": "《使用之后》· 材料整理过程",
+    "A working view from": "工作现场来自",
+    ", showing collected commercial paper and records arranged for observation and comparison. It documents one project within a broader practice.": "，呈现为观察与比较而整理的商业纸本与工作记录。这张图片记录的是更广泛实践中的一个项目。",
+
+    "Teaching · Field Study · Collaboration": "教学 · 田野研学 · 协作",
+    "Selected workshops, field studies and collaborative projects, documenting my roles in teaching, organising and learning.": "精选工作坊、田野研学与协作项目，记录我在教学、组织与学习中的角色。",
+    "Design Field Study Programme": "设计田野研学项目",
+    "August 2026 · Jiangmen / Kaiping · Participant": "2026年8月 · 江门 / 开平 · 参与者",
+    "Field visits and discussions on local heritage and architecture, alongside a collaborative project on “Reconstruction” and an individual visual response.": "围绕当地遗产与建筑开展实地考察和讨论，同时完成以“重构”为主题的协作项目与个人视觉回应。",
+    "Kaiping diaolou and the surrounding landscape during the field study.": "田野考察中的开平碉楼及周边景观。",
+    "Examining displayed printed material during a study visit.": "研学参访中观察展陈的印刷材料。",
+    "An architectural detail observed in Kaiping.": "在开平观察到的建筑细部。",
+    "Xiangyunsha Textile Heritage Workshop": "香云纱纺织非遗工作坊",
+    "2022 · Guangzhou · Lead Instructor & Organiser": "2022 · 广州 · 主要指导与组织",
+    "A field-based workshop focused on material qualities, observation of traditional textile processes and learning through making.": "一次以材料特性、传统纺织工艺观察及制作中的学习为重点的实地工作坊。",
+    "Participants working with fabric during the Xiangyunsha workshop.": "香云纱工作坊中的织物实践。",
+    "Material handling and dyeing at the production site.": "生产现场的材料处理与染整过程。",
+    "Xiangyunsha fabric laid out to dry in the sun.": "铺展在日光下晾晒的香云纱织物。",
+    "Community Art Project, Hong Kong": "香港社区艺术项目",
+    "2019 · Hong Kong · Lead Instructor & Project Coordinator": "2019 · 香港 · 主要指导与项目协调",
+    "A community mural project with The Society of Rehabilitation and Crime Prevention, Hong Kong, at Chan Chun Ha Yee Tsui House, involving visual research, drawing development, on-site painting, a project booklet and a small installation.": "与香港善导会合作、在陈震夏怡翠轩开展的社区墙绘项目，内容包括视觉研究、画面发展与现场绘制、项目手册及小型装置。",
+    "Painting in progress across the community mural panels.": "社区墙绘各画面的现场绘制过程。",
+    "Mengruo Wang painting on site during the collaborative project.": "王梦若在协作项目中参与现场绘制。",
+    "Developing the mural composition directly on the wall.": "直接在墙面上发展壁画构图。",
+    "Primary image · needed": "主图 · 待提供",
+    "Supporting image · needed": "辅助图片 · 待提供",
+    "Field study or group project in context": "田野研学或小组项目现场",
+    "“Reconstruction” process": "“重构”过程",
+    "Individual visual response": "个人视觉回应",
+    "Workshop overview": "工作坊全景",
+    "Material and process": "材料与工艺",
+    "Making outcome": "制作成果",
+    "Mural or on-site view": "壁画或现场视图",
+    "Collaborative process": "协作过程",
+    "Booklet or installation": "手册或装置",
+    "Please provide one landscape image showing the programme, site or collaborative work.": "请提供一张横向图片，呈现活动、场地或协作项目。",
+    "Group making, discussion or project outcome.": "小组制作、讨论或项目成果。",
+    "Your completed work or process documentation.": "你的完成作品或过程记录。",
+    "Please provide one landscape image showing participants, materials or the working setting.": "请提供一张横向图片，呈现参与者、材料或工作环境。",
+    "Close view of Xiangyunsha, tools or a demonstrated process.": "香云纱、工具或示范工艺的近景。",
+    "Participant work or a shared workshop outcome, clearly identified.": "清楚标注的参与者作品或工作坊共同成果。",
+    "Please provide one landscape image of the completed work in its community setting.": "请提供一张完成作品在社区现场的横向图片。",
+    "Research, guidance, making or installation activity.": "研究、指导、制作或安装活动。",
+    "Documentation that distinguishes your contribution and the shared outcome.": "能够区分你的贡献与共同成果的记录。",
 
     "Working across printed matter, material traces, embodied writing, and responsive systems of reading.": "我的创作横跨印刷物、材料痕迹、具身书写与响应式阅读系统。",
     "Alongside these materials, I work with artist-book structures and responsive interfaces. I am drawn to folds, stains, corrections, handwriting, numbers, stamps, and classifications—the traces through which former conditions of use remain partially perceptible.": "除这些材料外，我也使用艺术家书结构与响应式界面。我关注折痕、污渍、修改、手写、数字、印章与分类——正是通过这些痕迹，材料过去的使用条件仍能被部分感知。",
@@ -455,7 +721,7 @@
     "The University of Hong Kong": "香港大学",
     "MBA, part-time · Expected September 2026": "工商管理硕士（非全日制）· 预计2026年9月毕业",
     "School of the Art Institute of Chicago": "芝加哥艺术学院",
-    "BFA · Visual Communication Design": "艺术学士 · 视觉传达设计",
+    "BFA · Studies included visual communication, graphic design and typography": "艺术学士 · 学习内容包括视觉传达、平面设计与字体设计",
     "China Academy of Art": "中国美术学院",
     "Undergraduate study · Environmental Art Design": "本科阶段学习 · 环境艺术设计",
 
@@ -478,9 +744,17 @@
     "Withdrawal → Residue → Tracing → Translation → Experimental Re-operation → Possible Emergence": "退出运作 → 残留 → 追踪 → 转译 → 实验性重新运作 → 可能的涌现",
 
     "Selected Works": "精选作品",
+    "Artworks, artist books, material investigations and interactive experiments developed across a broad practice.": "从较广实践中发展出的艺术作品、艺术家书、材料研究与互动实验。",
     "Selected works examining how material traces, reading structures, and interactive structures can make relations perceptible.": "精选作品探索材料痕迹、阅读结构与互动结构如何使关系变得可感。",
     "Section 01": "章节 01",
     "Current Practice": "当前实践",
+    "Four current projects spanning collected commercial paper, embodied writing, artist-book structures and responsive digital conditions.": "四个当前项目，横跨收集的商业纸本、具身书写、艺术家书结构与响应式数字条件。",
+    "01 / Ongoing practice": "01 / 持续实践",
+    "02 / Running prototypes": "02 / 运行原型",
+    "Collected commercial paper · artist-book and spatial experiments": "收集的商业纸本 · 艺术家书与空间实验",
+    "A broader body of work developing artworks from collected packaging, wrappers, labels and other commercial papers through comparison, grouping and remaking.": "一项较广的创作实践，通过比较、分组与重新制作，将收集的包装、包纸、标签及其他商业纸本发展为艺术作品。",
+    "Artist-directed web and handheld prototypes · AI-assisted coding": "艺术家主导的网页与手持原型 · AI辅助编程",
+    "An interactive exploration in which movement, stillness and presence accumulate as blur, rupture, density and fading traces; future installation and audience study remain proposals.": "一项互动探索：移动、静止与在场积累为模糊、断裂、密度与逐渐消退的痕迹；未来装置与观众研究仍处于提案阶段。",
     "Four current projects through which material traces, bodily encounters, and interactive conditions are tested as distinct yet related forms of reading.": "四个当前项目，通过材料痕迹、身体遭遇与互动条件，测试彼此不同却又相互关联的阅读形式。",
     "01 / Work in progress": "01 / 进行中",
     "02 / Current": "02 / 当前",
@@ -494,7 +768,7 @@
     "A web-based perceptual field where movement, stillness, and presence accumulate as blur, rupture, density, and fading traces.": "一个基于网页的感知场域；移动、静止与在场在其中积累为模糊、断裂、密度与逐渐消退的痕迹。",
     "Three States of Order (Beijing Orders)": "秩序三态（北京秩序）",
     "Material prototype, speculative studies, interactive binding study": "材料原型、思辨性视觉研究、互动装帧研究",
-    "Dragon-scale-bound artist books translating embodied encounters with Beijing’s architectural and historical order into layered material reading.": "龙鳞装艺术家书，将身体对北京建筑与历史秩序的遭遇转译为层叠的材料阅读。",
+    "One hand-bound dragon-scale prototype and two speculative digital studies translating embodied encounters with Beijing’s architectural and historical order into layered material reading.": "一件手工龙鳞装原型与两组思辨性数字研究，将身体对北京建筑与历史秩序的遭遇转译为层叠的材料阅读。",
     "Ink, calligraphy practice paper, handmade paper, hand binding": "墨、书法练习纸、手工纸、手工装订",
     "A hand-bound book object gathering the pressure, correction, and residue of writing practice.": "一件手工装订的书本物件，汇集书写练习中的压力、修改与残留。",
     "Section 02": "章节 02",
@@ -1237,6 +1511,7 @@
     "The first path opened space; return converted novelty into accumulation.": "第一条路径打开空间；回返使新异性转化为积累。",
     "These hand-run checks verify differentiation between system rules. They are not participant findings and do not assign meaning, identity or psychological state to a viewer.": "这些手动运行的检查只验证系统规则之间是否形成差异。它们不是参与者研究结果，也不为观看者指定意义、身份或心理状态。",
     ...skinOfWritingTranslations,
+    ...skinTemporalReaderTranslations,
     ...invalidatedTicketsTranslations
   }));
 
@@ -1256,6 +1531,24 @@
     return value;
   }
 
+  function syncMobileMenuButton(button) {
+    const isOpen = button.getAttribute("aria-expanded") === "true";
+    const isChinese = document.documentElement.lang === "zh-CN";
+    const label = isChinese
+      ? (isOpen ? "关闭" : "菜单")
+      : (isOpen ? "Close" : "Menu");
+    button.textContent = label;
+    button.setAttribute("aria-label", label);
+  }
+
+  function closeMobileMenu(header) {
+    const button = header?.querySelector("[data-mobile-menu-toggle]");
+    if (!button) return;
+    header.classList.remove("is-menu-open");
+    button.setAttribute("aria-expanded", "false");
+    syncMobileMenuButton(button);
+  }
+
   function applyLanguage(language) {
     document.documentElement.lang = language;
     document.querySelectorAll("script, style").forEach((element) => {
@@ -1265,11 +1558,23 @@
     const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) {
-      if (node.parentElement?.closest("script, style, .language-toggle")) continue;
+      if (node.parentElement?.closest("script, style, .language-toggle, .mobile-menu-toggle")) continue;
       if (!originals.has(node)) originals.set(node, node.nodeValue);
       const original = originals.get(node);
       node.nodeValue = language === "zh-CN" ? translatedText(original, language) : original;
     }
+
+    document.querySelectorAll(".skin-machine-pipeline strong, .skin-machine-pipeline small").forEach((element) => {
+      const textNode = element.firstChild;
+      if (!textNode || textNode.nodeType !== Node.TEXT_NODE) return;
+      if (!originals.has(textNode)) originals.set(textNode, textNode.nodeValue);
+      const original = originals.get(textNode);
+      const key = normaliseText(original);
+      const translated = skinTemporalReaderTranslations[key] || skinOfWritingTranslations[key];
+      textNode.nodeValue = language === "zh-CN" && translated
+        ? original.replace(key, translated)
+        : original;
+    });
 
     document.querySelectorAll("[data-language-toggle]").forEach((button) => {
       button.setAttribute("aria-label", language === "zh-CN" ? "Switch to English" : "Switch to Chinese");
@@ -1280,6 +1585,8 @@
           : '<span class="is-active">EN</span><span>ZH</span>';
       }
     });
+
+    document.querySelectorAll("[data-mobile-menu-toggle]").forEach(syncMobileMenuButton);
   }
 
   function addToggle() {
@@ -1298,6 +1605,44 @@
       button.classList.add("language-toggle-fixed");
       document.body.append(button);
     }
+  }
+
+  function addMobileMenu() {
+    const header = document.querySelector(".landing-header, .site-header");
+    const navigation = header?.querySelector(".landing-nav, .nav");
+    if (!header || !navigation || header.querySelector("[data-mobile-menu-toggle]")) return;
+
+    if (!navigation.id) navigation.id = "primary-navigation";
+
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "mobile-menu-toggle";
+    button.dataset.mobileMenuToggle = "true";
+    button.setAttribute("aria-controls", navigation.id);
+    button.setAttribute("aria-expanded", "false");
+    syncMobileMenuButton(button);
+
+    button.addEventListener("click", () => {
+      const isOpen = button.getAttribute("aria-expanded") === "true";
+      header.classList.toggle("is-menu-open", !isOpen);
+      button.setAttribute("aria-expanded", String(!isOpen));
+      syncMobileMenuButton(button);
+    });
+
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => closeMobileMenu(header));
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMobileMenu(header);
+    });
+
+    const desktopQuery = window.matchMedia("(min-width: 761px)");
+    desktopQuery.addEventListener("change", (event) => {
+      if (event.matches) closeMobileMenu(header);
+    });
+
+    header.insertBefore(button, navigation);
   }
 
   const style = document.createElement("style");
@@ -1345,6 +1690,7 @@
   document.head.append(style);
 
   addToggle();
+  addMobileMenu();
   applyLanguage("en");
 
   let translationFrame = 0;
@@ -1354,7 +1700,7 @@
     const hasRelevantAddition = mutations.some((mutation) =>
       [...mutation.addedNodes].some((node) => {
         const element = node.nodeType === Node.ELEMENT_NODE ? node : mutation.target;
-        return !element.closest?.(".language-toggle, script, style");
+        return !element.closest?.(".language-toggle, .mobile-menu-toggle, script, style");
       })
     );
     if (!hasRelevantAddition) return;

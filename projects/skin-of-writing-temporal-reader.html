@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Where the Flow Breaks — Skin of Writing</title>
+    <meta name="description" content="A working interface prototype comparing measurable stillness with an embodied rupture in calligraphic flow.">
+    <link rel="stylesheet" href="../styles.css?v=20260907-2">
+    <link rel="stylesheet" href="../skin-temporal-reader.css?v=20260815-abc-1">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  </head>
+  <body class="temporal-reader-page">
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="../index.html" aria-label="Portfolio home">Mengruo Wang</a>
+      <nav class="nav">
+        <a aria-current="page" href="../works.html">Works</a>
+        <a href="../practice-learning.html">Practice &amp; Learning</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="temporal-reader-main">
+      <a class="back-link" href="skin-of-writing.html#temporal-study-title">Back to Skin of Writing</a>
+
+      <header class="temporal-reader-heading">
+        <div>
+          <p class="eyebrow">Research Instrument / Working Prototype</p>
+          <h1>Where the Flow Breaks</h1>
+        </div>
+        <p>
+          Can an interface reveal the difference between measurable stillness and an embodied
+          rupture in calligraphic flow—without asking computation to name <em>qi</em>?
+        </p>
+      </header>
+
+      <section class="temporal-reader-key" aria-label="Evidence roles">
+        <article><span>01 / Machine</span><strong>Measures visible change</strong><p>Video frames provide duration and a proxy for visible motion.</p></article>
+        <article><span>02 / Surface</span><strong>Retains the final trace</strong><p>The completed character compresses the action into one material image.</p></article>
+        <article><span>03 / Writer</span><strong>Interprets the break</strong><p>Only the writer identifies the imposed halt as a rupture of continuing <em>qi</em>.</p></article>
+      </section>
+
+      <section class="temporal-reader-instrument" aria-labelledby="reader-title" data-temporal-reader>
+        <header class="temporal-reader-instrument-header">
+          <div>
+            <p class="eyebrow">A/B/C Temporal Reader</p>
+            <h2 id="reader-title">Three instructions produce three different relations to writing time.</h2>
+          </div>
+          <div class="temporal-reader-switch" role="group" aria-label="Select recorded take">
+            <button type="button" data-take="a">A / Natural continuity</button>
+            <button type="button" class="is-active" data-take="b" aria-pressed="true">B / Forced interruption</button>
+            <button type="button" data-take="c">C / Deliberate retracing</button>
+          </div>
+        </header>
+
+        <div class="temporal-reader-stage">
+          <figure class="temporal-reader-video">
+            <video controls playsinline preload="metadata" poster="../assets/skin-of-writing/08_temporal-study/b-poster.jpg" data-reader-video>
+              <source src="../assets/skin-of-writing/08_temporal-study/b-writing-web.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <figcaption><span data-video-label>Take B / recorded action</span><b data-video-time>00:00 / 00:33</b></figcaption>
+          </figure>
+
+          <figure class="temporal-reader-trace">
+            <img src="../assets/skin-of-writing/08_temporal-study/final-b/01_original.png" alt="Final trace from Take B" data-reader-trace>
+            <figcaption><span>Final surface</span><b>Chronology unavailable</b></figcaption>
+          </figure>
+
+          <div class="temporal-reader-reading" aria-live="polite">
+            <span>Current reading</span>
+            <strong data-reader-state>Forced interruption</strong>
+            <p data-reader-detail>The instruction inserts stops into the writing sequence. Their bodily meaning is not contained in the final shape.</p>
+          </div>
+        </div>
+
+        <div class="temporal-reader-timeline">
+          <div class="temporal-reader-timeline-label">
+            <span>Visible frame change / observational proxy</span>
+            <b data-duration-label>32.7 sec</b>
+          </div>
+          <div class="temporal-reader-chart" data-reader-chart>
+            <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-label="Video frame-change signal">
+              <g data-interruption-zones></g>
+              <path data-motion-path vector-effect="non-scaling-stroke"></path>
+              <line data-playhead x1="0" x2="0" y1="0" y2="120" vector-effect="non-scaling-stroke"></line>
+            </svg>
+          </div>
+          <div class="temporal-reader-ticks" data-timeline-ticks></div>
+          <p class="temporal-reader-method-note" data-method-note>
+            Shaded intervals mark approximate low-motion regions observed in Take B. They locate visible stillness; they do not identify <em>qi</em>.
+          </p>
+        </div>
+
+        <div class="temporal-reader-accounts">
+          <article>
+            <span>Machine observation</span>
+            <strong data-machine-account>Motion falls and resumes</strong>
+            <p data-machine-detail>The recording can locate intervals of reduced visible movement and subsequent restart.</p>
+          </article>
+          <article>
+            <span>Embodied account</span>
+            <strong data-body-account>The imposed halt cuts the continuing flow of qi.</strong>
+            <p data-body-detail>Continuing afterwards does not feel like breathing through a natural transition; it feels like beginning again.</p>
+          </article>
+          <article class="temporal-reader-gap">
+            <span>Interpretive gap</span>
+            <strong data-gap-account>Zero motion is not the same as broken qi.</strong>
+            <p data-gap-detail>The system measures an event. The writer supplies its calligraphic and bodily meaning.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="temporal-reader-principle">
+        <p class="eyebrow">Design principle</p>
+        <p>The interface does not ask the machine to judge calligraphic vitality. It keeps measurement, material trace, and embodied interpretation visibly separate.</p>
+      </section>
+    </main>
+    <script src="../skin-temporal-reader.js?v=20260815-abc-1"></script>
+    <script src="../language.js?v=20260907-2"></script>
+  </body>
+</html>

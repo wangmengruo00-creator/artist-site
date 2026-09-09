@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Provisional Relation Field — The Bureau of Invalidated Tickets</title>
+    <meta name="description" content="A draggable relation field generated from 185 collected source scans and three provisional conditions of machine reading.">
+    <link rel="stylesheet" href="../styles.css?v=20260907-2">
+    <link rel="stylesheet" href="../machine-reading-network-preview.css">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../research-navigation.css">
+  </head>
+  <body class="machine-network-page" data-mode="visual" data-zoom-band="far">
+    <header class="bureau-bar">
+      <div class="bureau-identity">
+        <a class="bureau-back" href="invalidated-tickets-machine-reading-preview.html" aria-label="Return to Machine Reading Study">←</a>
+        <div>
+          <strong>BUREAU READING SYSTEM</strong>
+          <span>Run 02 output visualisation</span>
+        </div>
+      </div>
+
+      <nav class="bureau-lenses" aria-label="Relation lens">
+        <span>RELATION LENS</span>
+        <div>
+          <button class="is-active" type="button" data-mode-button="visual"><i>01</i>Visual form</button>
+          <button type="button" data-mode-button="text"><i>02</i>Shared text</button>
+          <button type="button" data-mode-button="discrepancy"><i>03</i>Reading discrepancy</button>
+        </div>
+      </nav>
+
+      <div class="bureau-utility">
+        <span><b>185</b> source scans</span>
+        <a href="invalidated-tickets-archive.html">Collection index</a>
+        <button type="button" data-help-open>How it works</button>
+      </div>
+    </header>
+
+    <main class="bureau-workspace">
+      <section class="bureau-field" data-network-field tabindex="0" aria-label="Drag and zoom to inspect the relation field">
+        <div class="bureau-stage" data-network-stage>
+          <canvas class="bureau-lines" width="2400" height="1500" aria-hidden="true"></canvas>
+          <div class="bureau-nodes" data-network-nodes></div>
+        </div>
+
+        <div class="bureau-field-label" aria-live="polite">
+          <span data-field-kicker>PROVISIONAL MACHINE RELATION / VISUAL FORM</span>
+          <h1 data-field-title>Choose one record.<br>Follow what it connects to.</h1>
+          <p data-field-note>The whole collection remains present. Selecting one scan reveals three local relations in the current lens.</p>
+        </div>
+
+        <div class="bureau-instruction">
+          <span>Drag the field</span><i></i><span>Scroll to zoom</span><i></i><span>Select any record</span>
+        </div>
+
+        <div class="bureau-map-tools" role="group" aria-label="Field scale">
+          <button type="button" data-zoom-out aria-label="Zoom out">−</button>
+          <button type="button" data-fit>Fit</button>
+          <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+        </div>
+
+        <div class="bureau-mode-key" data-network-legend aria-live="polite">
+          <span><i></i><b data-key-title>Measured visual proximity</b></span>
+          <span data-key-note>Click a scan to reveal only its three nearest visual neighbours</span>
+        </div>
+
+        <div class="bureau-trail" data-trail aria-live="polite">
+          <span>PATH</span>
+          <div data-trail-items><em>No record selected</em></div>
+          <button type="button" data-trail-clear hidden>Clear</button>
+        </div>
+      </section>
+
+      <aside class="bureau-record" data-network-record aria-live="polite" aria-hidden="true">
+        <div class="bureau-record-bar">
+          <span data-record-id>T–027</span>
+          <span data-record-state>Machine output</span>
+          <button type="button" data-record-close aria-label="Close record">×</button>
+        </div>
+
+        <figure class="bureau-record-object">
+          <img data-record-image src="../assets/invalidated-tickets/archive-items/food/t027.webp" alt="Selected source scan">
+          <figcaption>
+            <span data-record-page>SOURCE PAGE 03</span>
+            <span data-record-cluster>VISUAL GROUP 01</span>
+          </figcaption>
+        </figure>
+
+        <div class="bureau-record-content">
+          <div class="bureau-record-heading">
+            <span data-relation-heading>RELATIONS / VISUAL FORM</span>
+            <h2 data-record-assessment>Three local neighbours</h2>
+          </div>
+
+          <section class="bureau-connections">
+            <p data-relation-explanation></p>
+            <div data-connection-list></div>
+          </section>
+
+          <div class="bureau-evidence-tabs" role="group" aria-label="Evidence view">
+            <button class="is-active" type="button" data-evidence-tab="object">Object</button>
+            <button type="button" data-evidence-tab="machine">Machine</button>
+            <button type="button" data-evidence-tab="difference">Difference</button>
+          </div>
+
+          <section class="bureau-evidence is-active" data-evidence-panel="object">
+            <span>VISIBLE RECORD / HUMAN DESCRIPTION</span>
+            <p data-record-visible></p>
+          </section>
+
+          <section class="bureau-evidence" data-evidence-panel="machine" hidden>
+            <dl>
+              <div><dt>OCR confidence</dt><dd data-record-confidence>0.000</dd></div>
+              <div><dt>Visual group</dt><dd data-record-cluster-value>01</dd></div>
+            </dl>
+            <span>RAW OCR / RUN 02</span>
+            <p class="bureau-ocr" data-record-machine></p>
+          </section>
+
+          <section class="bureau-evidence" data-evidence-panel="difference" hidden>
+            <details open><summary>Preserved</summary><p data-record-preserved></p></details>
+            <details><summary>Altered</summary><p data-record-altered></p></details>
+            <details><summary>Omitted</summary><p data-record-omitted></p></details>
+            <details><summary>Reconstructed</summary><p data-record-reconstructed></p></details>
+            <div class="bureau-next"><span>NEXT VERIFICATION</span><p data-record-next></p></div>
+          </section>
+
+          <a class="bureau-pilot-link" href="invalidated-tickets-experiment.html">
+            <span>INTERPRETIVE PROTOTYPE / PROVISIONAL STUDY</span>
+            <strong>Test a selected relation as a rule&nbsp; →</strong>
+          </a>
+        </div>
+      </aside>
+    </main>
+
+    <div class="bureau-guide" data-guide role="dialog" aria-modal="true" aria-labelledby="guide-title">
+      <div class="bureau-guide-card">
+        <button class="bureau-guide-close" type="button" data-help-close aria-label="Close guide">×</button>
+        <span>HOW TO READ THIS FIELD</span>
+        <h2 id="guide-title">A connection is a proposal,<br>not a historical fact.</h2>
+        <p>
+          The field contains 185 source scans from an ongoing collection. Choose a relation lens,
+          select one record, and follow the three connections that become visible.
+        </p>
+        <div class="bureau-guide-relations">
+          <div><b>01</b><span>Visual form<small>Nearest neighbours measured from image features</small></span></div>
+          <div><b>02</b><span>Shared text<small>Years, places, units or OCR fragments found in both scans</small></span></div>
+          <div><b>03</b><span>Reading discrepancy<small>Similar ways machine reading alters, omits or flattens the object</small></span></div>
+        </div>
+        <button class="bureau-enter" type="button" data-help-close>Enter the relation field →</button>
+        <footer>
+          <span>Working interface model</span>
+          <span>Relations remain provisional until object-level verification.</span>
+        </footer>
+      </div>
+    </div>
+
+    <script src="../assets/invalidated-tickets/machine-reading-network-data.js"></script>
+    <script src="../machine-reading-network-preview.js"></script>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+{
+  "object": "Sweet wrapper referred to in V7 as Xiaorensutang; exact central Chinese lettering includes an incomplete/nonstandard final glyph",
+  "artist_measured_size_cm": [
+    9.5,
+    6.5
+  ],
+  "date_run": "2026-09-09",
+  "conditions_confirmed_by_artist": true,
+  "normalisation": "C1-C3: manual four-corner perspective correction to 1170 x 800 px. C4: qualitative source photograph retained because two wrapper corners extend beyond the frame.",
+  "boundary": "Observed handling sequence, not a calibrated single-variable material test. C1-C3 metrics describe the captured images after perspective correction and do not identify paper composition or causal effects. C4 is excluded from quantitative comparison.",
+  "samples": [
+    {
+      "id": "XST-C1",
+      "condition": "white backing / album page",
+      "source": "/Users/wangmengruo/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wangmengruois_e707/temp/RWTemp/2026-09/9e20f478899dc29eb19741386f9343c8/969372cc77d34eb5e3999a799cc3d763.jpg",
+      "corners": [
+        [
+          151,
+          279
+        ],
+        [
+          1297,
+          272
+        ],
+        [
+          1261,
+          1060
+        ],
+        [
+          158,
+          1058
+        ]
+      ]
+    },
+    {
+      "id": "XST-C2",
+      "condition": "hand-held / ordinary indoor light",
+      "source": "/Users/wangmengruo/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wangmengruois_e707/temp/RWTemp/2026-09/9e20f478899dc29eb19741386f9343c8/d4c8df231be78427919783cae5d2bdd4.jpg",
+      "corners": [
+        [
+          102,
+          437
+        ],
+        [
+          834,
+          408
+        ],
+        [
+          837,
+          934
+        ],
+        [
+          113,
+          969
+        ]
+      ]
+    },
+    {
+      "id": "XST-C3",
+      "condition": "held against the hand",
+      "source": "/Users/wangmengruo/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wangmengruois_e707/temp/RWTemp/2026-09/9e20f478899dc29eb19741386f9343c8/83c2c25503cb8a7ae9335c73af1c58b4.jpg",
+      "corners": [
+        [
+          132,
+          103
+        ],
+        [
+          1088,
+          113
+        ],
+        [
+          1088,
+          819
+        ],
+        [
+          136,
+          876
+        ]
+      ]
+    },
+    {
+      "id": "XST-C4",
+      "condition": "held toward strong light",
+      "source": "/Users/wangmengruo/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wangmengruois_e707/temp/RWTemp/2026-09/9e20f478899dc29eb19741386f9343c8/242eafc503f9a39a1ac9f0410b8cd128.jpg",
+      "corners": null,
+      "comparison_note": "Qualitative evidence only: two wrapper corners extend beyond the photograph, so a full-boundary perspective correction is not supportable."
+    }
+  ]
+}

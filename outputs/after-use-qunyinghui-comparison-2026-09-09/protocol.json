@@ -1,0 +1,61 @@
+{
+  "date_run": "2026-09-09",
+  "objects": [
+    "QYH-A upper object",
+    "QYH-B lower object"
+  ],
+  "artist_measured_size_cm": "16 x 10 each",
+  "source_condition": "two objects photographed together on one album page",
+  "normalisation": "manual four-corner perspective correction to 1280 x 800 pixels",
+  "machine_operations": [
+    "image measurements",
+    "Apple Vision OCR (run separately)"
+  ],
+  "boundary": "Exploratory captured-image comparison. The run does not authenticate, date, or establish the printing process of either object. The collected old-item/reprint descriptions are not mapped to A/B.",
+  "samples": [
+    {
+      "id": "QYH-A",
+      "position": "upper object in source photograph",
+      "corners": [
+        [
+          112,
+          137
+        ],
+        [
+          1145,
+          203
+        ],
+        [
+          1110,
+          884
+        ],
+        [
+          85,
+          798
+        ]
+      ]
+    },
+    {
+      "id": "QYH-B",
+      "position": "lower object in source photograph",
+      "corners": [
+        [
+          85,
+          811
+        ],
+        [
+          1086,
+          884
+        ],
+        [
+          1010,
+          1510
+        ],
+        [
+          68,
+          1390
+        ]
+      ]
+    }
+  ]
+}

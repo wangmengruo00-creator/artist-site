@@ -1,0 +1,1472 @@
+:root {
+  --allocation-paper: #f3efe5;
+  --allocation-card: #f8f5ed;
+  --allocation-ink: #292722;
+  --allocation-muted: #6f695f;
+  --allocation-rule: #c9c1b3;
+  --allocation-red: #87372d;
+  --allocation-blue: #304b67;
+}
+
+body.allocation-experiment-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(48, 75, 103, 0.035) 1px, transparent 1px),
+    var(--allocation-paper);
+  background-size: 100% 28px;
+  color: var(--allocation-ink);
+}
+
+.allocation-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) auto minmax(150px, 1fr);
+  min-height: 72px;
+  align-items: center;
+  gap: 22px;
+  padding: 12px clamp(18px, 4vw, 52px);
+  border-bottom: 1px solid var(--allocation-ink);
+  background: rgba(243, 239, 229, 0.96);
+}
+
+.allocation-topbar > div {
+  display: grid;
+  gap: 3px;
+  text-align: center;
+}
+
+.allocation-topbar > a:last-child {
+  text-align: right;
+}
+
+.allocation-topbar a,
+.allocation-topbar span,
+.allocation-kicker,
+.allocation-progress button,
+.allocation-stage-heading > p,
+.allocation-stage-heading > span,
+.allocation-stage-action p,
+.allocation-ticket-card span,
+.allocation-evidence-stack span,
+.allocation-translation-grid span,
+.allocation-rule-card span,
+.allocation-system-status span,
+.allocation-system-status button,
+.allocation-test-card span,
+.allocation-change-card span,
+.allocation-event-log > span,
+.allocation-reflection span {
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+}
+
+.allocation-topbar a,
+.allocation-topbar span {
+  color: var(--allocation-muted);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.allocation-topbar strong {
+  font-size: 10px;
+  font-weight: 540;
+  letter-spacing: 0.07em;
+}
+
+.allocation-main {
+  width: min(1240px, calc(100% - clamp(36px, 7vw, 104px)));
+  margin: 0 auto;
+  padding: clamp(54px, 8vw, 102px) 0 120px;
+}
+
+.allocation-intro {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.78fr) minmax(420px, 1.22fr);
+  gap: clamp(38px, 7vw, 96px);
+  padding-bottom: clamp(54px, 8vw, 94px);
+}
+
+.allocation-kicker,
+.allocation-stage-heading > p {
+  margin: 0 0 14px;
+  color: var(--allocation-red);
+  font-size: 9px;
+  letter-spacing: 0.09em;
+}
+
+.allocation-intro h1 {
+  margin: 0;
+  font-size: clamp(58px, 9vw, 116px);
+  font-weight: 300;
+  line-height: 0.88;
+  letter-spacing: -0.045em;
+}
+
+.allocation-intro-copy {
+  padding-top: 22px;
+  border-top: 1px solid var(--allocation-ink);
+}
+
+.allocation-intro-copy p {
+  max-width: 690px;
+  color: #5e5951;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.allocation-intro-copy .allocation-lede {
+  margin: 0 0 32px;
+  color: var(--allocation-ink);
+  font-family: var(--display);
+  font-size: clamp(24px, 2.6vw, 36px);
+  line-height: 1.3;
+}
+
+.allocation-progress {
+  position: sticky;
+  top: 72px;
+  z-index: 15;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--allocation-ink);
+  border-bottom: 1px solid var(--allocation-ink);
+  background: rgba(243, 239, 229, 0.96);
+}
+
+.allocation-progress button {
+  min-height: 58px;
+  padding: 9px 12px;
+  border: 0;
+  border-right: 1px solid var(--allocation-rule);
+  background: transparent;
+  color: var(--allocation-muted);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.allocation-progress button:last-child {
+  border-right: 0;
+}
+
+.allocation-progress button span {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--allocation-red);
+}
+
+.allocation-progress button.is-active {
+  background: var(--allocation-ink);
+  color: var(--allocation-paper);
+}
+
+.allocation-progress button.is-complete:not(.is-active) {
+  background: rgba(48, 75, 103, 0.075);
+  cursor: pointer;
+}
+
+.allocation-progress button:disabled {
+  opacity: 0.38;
+}
+
+.allocation-stage {
+  padding: clamp(48px, 7vw, 84px) 0 0;
+}
+
+.allocation-stage[hidden] {
+  display: none;
+}
+
+.allocation-stage-heading {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.36fr) minmax(0, 1fr);
+  gap: 12px clamp(34px, 6vw, 84px);
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-stage-heading > p {
+  grid-row: 1 / span 2;
+}
+
+.allocation-stage-heading h2 {
+  max-width: 780px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(30px, 4vw, 54px);
+  font-weight: 350;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.allocation-stage-heading > span {
+  max-width: 660px;
+  color: var(--allocation-muted);
+  font-size: 8px;
+  line-height: 1.55;
+  letter-spacing: 0.045em;
+}
+
+.allocation-ticket-grid,
+.allocation-test-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.allocation-ticket-card,
+.allocation-test-card {
+  position: relative;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid var(--allocation-rule);
+  background: rgba(248, 245, 237, 0.84);
+  color: var(--allocation-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 180ms ease, transform 180ms ease, opacity 180ms ease;
+}
+
+.allocation-ticket-card:hover,
+.allocation-test-card:not(:disabled):hover {
+  border-color: var(--allocation-red);
+  transform: translateY(-4px);
+}
+
+.allocation-ticket-card.is-selected {
+  border-color: var(--allocation-red);
+  outline: 2px solid var(--allocation-red);
+  outline-offset: 4px;
+}
+
+.allocation-ticket-card img,
+.allocation-test-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  background: #f4f0e7;
+  filter: saturate(0.88) contrast(1.02);
+}
+
+.allocation-ticket-card span,
+.allocation-test-card span {
+  display: block;
+  margin: 8px 0 3px;
+  color: var(--allocation-red);
+  font-size: 7px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.allocation-ticket-card strong,
+.allocation-test-card strong {
+  display: block;
+  overflow: hidden;
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.allocation-stage-action {
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-top: 38px;
+  padding: 15px 0;
+  border-top: 1px solid var(--allocation-red);
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-stage-action p {
+  max-width: 620px;
+  margin: 0;
+  color: var(--allocation-muted);
+  font-size: 8px;
+  line-height: 1.55;
+  letter-spacing: 0.045em;
+}
+
+.allocation-stage-action button,
+.allocation-system-status button {
+  border: 1px solid var(--allocation-red);
+  background: transparent;
+  color: var(--allocation-red);
+  cursor: pointer;
+}
+
+.allocation-stage-action button {
+  min-height: 44px;
+  padding: 10px 16px;
+  font-family: var(--display);
+  font-size: 17px;
+}
+
+.allocation-stage-action button:hover:not(:disabled) {
+  background: var(--allocation-red);
+  color: var(--allocation-paper);
+}
+
+.allocation-stage-action button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.allocation-trace-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(440px, 1.2fr);
+  gap: clamp(34px, 7vw, 98px);
+  align-items: start;
+  margin-top: 38px;
+}
+
+.allocation-selected-object {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--allocation-rule);
+  background: var(--allocation-card);
+}
+
+.allocation-selected-object img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+}
+
+.allocation-selected-object figcaption {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--allocation-rule);
+  color: var(--allocation-red);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 8px;
+  letter-spacing: 0.06em;
+}
+
+.allocation-evidence-stack {
+  border-top: 1px solid var(--allocation-ink);
+}
+
+.allocation-evidence-stack article {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 22px;
+  padding: 15px 0 17px;
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-evidence-stack span,
+.allocation-translation-grid span,
+.allocation-rule-card span,
+.allocation-change-card span,
+.allocation-event-log > span,
+.allocation-reflection span {
+  color: var(--allocation-red);
+  font-size: 8px;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.allocation-evidence-stack p,
+.allocation-translation-grid p {
+  margin: 0;
+  color: #565149;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.allocation-translation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 38px;
+  border-top: 1px solid var(--allocation-ink);
+  border-left: 1px solid var(--allocation-rule);
+}
+
+.allocation-translation-grid article {
+  min-height: 250px;
+  padding: 18px;
+  border-right: 1px solid var(--allocation-rule);
+  border-bottom: 1px solid var(--allocation-rule);
+  background: rgba(248, 245, 237, 0.64);
+}
+
+.allocation-translation-grid h3 {
+  margin: 54px 0 20px;
+  font-family: var(--display);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.allocation-rule-card,
+.allocation-reflection {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 30px;
+  margin-top: 34px;
+  padding: 22px 0 25px;
+  border-top: 1px solid var(--allocation-red);
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-rule-card p,
+.allocation-reflection p {
+  max-width: 760px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(21px, 2.5vw, 32px);
+  line-height: 1.38;
+}
+
+.allocation-system-status {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  margin-top: 34px;
+  border-top: 1px solid var(--allocation-ink);
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-system-status > div {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+  border-right: 1px solid var(--allocation-rule);
+}
+
+.allocation-system-status span,
+.allocation-test-card span {
+  color: var(--allocation-muted);
+  font-size: 7px;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.allocation-system-status strong {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.allocation-system-status button {
+  margin: 11px;
+  padding: 7px 12px;
+  font-size: 7px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.allocation-test-card {
+  cursor: pointer;
+}
+
+.allocation-test-card::after {
+  display: block;
+  margin-top: 8px;
+  color: var(--allocation-red);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 7px;
+  letter-spacing: 0.055em;
+  content: attr(data-state-label);
+  text-transform: uppercase;
+}
+
+.allocation-test-card:disabled {
+  cursor: default;
+  filter: grayscale(1);
+  opacity: 0.25;
+}
+
+.allocation-test-card.is-depleted {
+  opacity: 0.12;
+}
+
+.allocation-test-card.is-chosen {
+  border-color: var(--allocation-red);
+  outline: 2px solid var(--allocation-red);
+  outline-offset: 4px;
+}
+
+.allocation-aftereffect {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 38px;
+  border-top: 1px solid var(--allocation-ink);
+  border-left: 1px solid var(--allocation-rule);
+}
+
+.allocation-change-card {
+  min-height: 170px;
+  padding: 17px;
+  border-right: 1px solid var(--allocation-rule);
+  border-bottom: 1px solid var(--allocation-rule);
+  background: rgba(248, 245, 237, 0.66);
+}
+
+.allocation-change-card strong {
+  display: block;
+  margin-top: 48px;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.allocation-event-log {
+  margin-top: 34px;
+  padding-top: 14px;
+  border-top: 1px solid var(--allocation-ink);
+}
+
+.allocation-event-log ol {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.allocation-event-log li {
+  display: grid;
+  grid-template-columns: 115px minmax(0, 1fr);
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--allocation-rule);
+  color: #5c574f;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.allocation-event-log li span {
+  color: var(--allocation-red);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 8px;
+}
+
+@media (max-width: 900px) {
+  .allocation-intro,
+  .allocation-trace-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-ticket-grid,
+  .allocation-test-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .allocation-stage-heading {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .allocation-topbar {
+    grid-template-columns: 1fr 1fr;
+    min-height: 62px;
+  }
+
+  .allocation-topbar > div {
+    display: none;
+  }
+
+  .allocation-main {
+    width: min(100% - 28px, 1240px);
+    padding-top: 42px;
+  }
+
+  .allocation-intro {
+    gap: 34px;
+  }
+
+  .allocation-progress {
+    top: 62px;
+    overflow-x: auto;
+    grid-template-columns: repeat(5, minmax(105px, 1fr));
+  }
+
+  .allocation-stage-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-stage-heading > p {
+    grid-row: auto;
+  }
+
+  .allocation-ticket-grid,
+  .allocation-test-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allocation-ticket-card img,
+  .allocation-test-card img {
+    height: 128px;
+  }
+
+  .allocation-stage-action {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .allocation-translation-grid,
+  .allocation-aftereffect {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-translation-grid article {
+    min-height: 0;
+  }
+
+  .allocation-translation-grid h3 {
+    margin-top: 30px;
+  }
+
+  .allocation-rule-card,
+  .allocation-reflection,
+  .allocation-evidence-stack article {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-system-status {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allocation-system-status > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .allocation-system-status button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .allocation-ticket-card,
+  .allocation-test-card {
+    transition: none;
+  }
+}
+
+/* System-diagram revision: the experiment reads as an operational field, not an editorial spread. */
+body.allocation-experiment-page {
+  background:
+    linear-gradient(90deg, rgba(48, 75, 103, 0.045) 1px, transparent 1px),
+    linear-gradient(rgba(48, 75, 103, 0.04) 1px, transparent 1px),
+    #eeebe2;
+  background-size: 28px 28px;
+}
+
+.allocation-topbar {
+  min-height: 62px;
+  padding-block: 9px;
+  background: rgba(238, 235, 226, 0.97);
+}
+
+.allocation-main {
+  width: min(1420px, calc(100% - clamp(32px, 5vw, 76px)));
+  padding-top: 32px;
+}
+
+.allocation-intro {
+  grid-template-columns: minmax(270px, 0.72fr) minmax(420px, 1.45fr) minmax(190px, 0.55fr);
+  gap: 0;
+  margin-bottom: 24px;
+  padding: 0;
+  border-top: 1px solid var(--allocation-ink);
+  border-bottom: 1px solid var(--allocation-rule);
+  background: rgba(248, 245, 237, 0.72);
+}
+
+.allocation-intro > div:first-child,
+.allocation-intro-copy,
+.allocation-intro-status {
+  min-width: 0;
+  padding: 24px;
+}
+
+.allocation-intro-copy,
+.allocation-intro-status {
+  border-left: 1px solid var(--allocation-rule);
+}
+
+.allocation-intro h1 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: clamp(44px, 5.4vw, 78px);
+  line-height: 0.92;
+}
+
+.allocation-intro-copy {
+  display: grid;
+  grid-template-columns: minmax(250px, 1.2fr) minmax(220px, 0.8fr);
+  gap: clamp(22px, 3vw, 48px);
+  align-items: start;
+  border-top: 0;
+}
+
+.allocation-intro-copy .allocation-lede {
+  margin: 0;
+  font-size: clamp(21px, 2.1vw, 31px);
+  line-height: 1.27;
+}
+
+.allocation-intro-copy > p:not(.allocation-lede) {
+  margin: 2px 0 0;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.allocation-intro-status {
+  display: grid;
+  align-content: start;
+  margin: 0;
+}
+
+.allocation-intro-status > div {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-intro-status dt,
+.allocation-intro-status dd {
+  margin: 0;
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 7px;
+  line-height: 1.45;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.allocation-intro-status dt {
+  color: var(--allocation-red);
+}
+
+.allocation-intro-status dd {
+  color: var(--allocation-muted);
+}
+
+.allocation-intro-status i {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: var(--allocation-red);
+  animation: allocation-pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes allocation-pulse {
+  50% { opacity: 0.25; }
+}
+
+.allocation-progress {
+  top: 62px;
+  gap: 14px;
+  padding: 12px;
+  border: 1px solid var(--allocation-ink);
+  background:
+    linear-gradient(90deg, rgba(48, 75, 103, 0.04) 1px, transparent 1px),
+    rgba(248, 245, 237, 0.96);
+  background-size: 20px 20px;
+}
+
+.allocation-progress button {
+  position: relative;
+  min-height: 54px;
+  padding: 9px 12px;
+  border: 1px solid var(--allocation-rule);
+  background: var(--allocation-card);
+}
+
+.allocation-progress button:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: -15px;
+  z-index: 3;
+  width: 14px;
+  border-top: 1px solid var(--allocation-red);
+  content: "";
+}
+
+.allocation-progress button:not(:last-child)::before {
+  position: absolute;
+  top: calc(50% - 3px);
+  right: -15px;
+  z-index: 4;
+  width: 6px;
+  height: 6px;
+  border-top: 1px solid var(--allocation-red);
+  border-right: 1px solid var(--allocation-red);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.allocation-progress button.is-active {
+  border-color: var(--allocation-ink);
+  background: var(--allocation-ink);
+}
+
+.allocation-stage {
+  margin-top: 20px;
+  padding: 0 28px 28px;
+  border: 1px solid var(--allocation-ink);
+  background:
+    radial-gradient(circle at 74% 20%, rgba(255, 255, 255, 0.72), transparent 34%),
+    linear-gradient(90deg, rgba(48, 75, 103, 0.04) 1px, transparent 1px),
+    linear-gradient(rgba(48, 75, 103, 0.035) 1px, transparent 1px),
+    rgba(246, 243, 235, 0.9);
+  background-size: auto, 28px 28px, 28px 28px;
+}
+
+.allocation-stage-heading {
+  grid-template-columns: 190px minmax(0, 1fr) minmax(190px, 0.42fr);
+  gap: 18px 34px;
+  margin: 0 -28px;
+  padding: 20px 28px;
+  border-bottom: 1px solid var(--allocation-ink);
+  background: rgba(248, 245, 237, 0.9);
+}
+
+.allocation-stage-heading > p {
+  grid-row: auto;
+  align-self: start;
+  margin: 3px 0 0;
+}
+
+.allocation-stage-heading h2 {
+  font-size: clamp(28px, 3.2vw, 43px);
+}
+
+.allocation-stage-heading > span {
+  align-self: start;
+  padding-top: 4px;
+  border-top: 1px solid var(--allocation-rule);
+}
+
+.allocation-ticket-grid,
+.allocation-test-grid {
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.allocation-ticket-card,
+.allocation-test-card {
+  padding: 7px;
+  border-color: rgba(70, 66, 59, 0.55);
+  box-shadow: 0 8px 20px rgba(41, 39, 34, 0.045);
+}
+
+.allocation-ticket-card::before,
+.allocation-test-card::before {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 15px;
+  height: 15px;
+  border-top: 2px solid var(--allocation-red);
+  border-left: 2px solid var(--allocation-red);
+  content: "";
+  opacity: 0.42;
+}
+
+.allocation-ticket-card img,
+.allocation-test-card img {
+  height: 132px;
+}
+
+.allocation-stage-action {
+  min-height: 66px;
+  margin-top: 28px;
+  padding: 10px 0 0;
+  border-bottom: 0;
+}
+
+.allocation-stage-action button {
+  min-height: 38px;
+  padding: 8px 13px;
+  background: var(--allocation-ink);
+  color: var(--allocation-paper);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 8px;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.allocation-stage-action button:hover:not(:disabled) {
+  border-color: var(--allocation-red);
+  background: var(--allocation-red);
+}
+
+.allocation-translation-grid,
+.allocation-aftereffect {
+  gap: 14px;
+  border-left: 0;
+}
+
+.allocation-translation-grid article,
+.allocation-change-card {
+  border: 1px solid var(--allocation-rule);
+}
+
+.allocation-system-status {
+  background: rgba(248, 245, 237, 0.86);
+}
+
+@media (max-width: 1040px) {
+  .allocation-intro {
+    grid-template-columns: minmax(240px, 0.7fr) minmax(0, 1.3fr);
+  }
+
+  .allocation-intro-status {
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--allocation-rule);
+    border-left: 0;
+  }
+
+  .allocation-intro-status > div {
+    grid-template-columns: 1fr;
+    padding-right: 12px;
+  }
+
+  .allocation-stage-heading {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+
+  .allocation-stage-heading > span {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .allocation-main {
+    width: min(100% - 20px, 1420px);
+    padding-top: 16px;
+  }
+
+  .allocation-intro {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-intro-copy {
+    grid-template-columns: 1fr;
+    border-top: 1px solid var(--allocation-rule);
+    border-left: 0;
+  }
+
+  .allocation-intro-status {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allocation-progress {
+    gap: 8px;
+  }
+
+  .allocation-progress button:not(:last-child)::after,
+  .allocation-progress button:not(:last-child)::before {
+    display: none;
+  }
+
+  .allocation-stage {
+    padding: 0 14px 18px;
+  }
+
+  .allocation-stage-heading {
+    grid-template-columns: 1fr;
+    margin: 0 -14px;
+    padding: 16px 14px;
+  }
+
+  .allocation-stage-heading > span {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .allocation-intro-status i {
+    animation: none;
+  }
+}
+
+/* Operational map / AMC-facing research diagram */
+.allocation-map-frame {
+  position: relative;
+  margin-top: 8px;
+  border: 1px solid var(--allocation-ink);
+  background:
+    linear-gradient(90deg, rgba(48, 75, 103, 0.045) 1px, transparent 1px),
+    linear-gradient(rgba(48, 75, 103, 0.04) 1px, transparent 1px),
+    rgba(248, 245, 237, 0.86);
+  background-size: 20px 20px;
+  overflow: hidden;
+}
+
+.allocation-map-frame::before,
+.allocation-map-frame::after {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  content: "";
+  pointer-events: none;
+}
+
+.allocation-map-frame::before {
+  top: -1px;
+  left: -1px;
+  border-top: 3px solid var(--allocation-red);
+  border-left: 3px solid var(--allocation-red);
+}
+
+.allocation-map-frame::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 3px solid var(--allocation-red);
+  border-bottom: 3px solid var(--allocation-red);
+}
+
+.allocation-map-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.48fr);
+  gap: 36px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--allocation-ink);
+}
+
+.allocation-map-header p,
+.allocation-map-header h2 {
+  margin: 0;
+}
+
+.allocation-map-header div > p,
+.allocation-map-header > p,
+.allocation-map-layers,
+.allocation-feedback-loop {
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  text-transform: uppercase;
+}
+
+.allocation-map-header div > p {
+  margin-bottom: 5px;
+  color: var(--allocation-red);
+  font-size: 7px;
+  letter-spacing: 0.09em;
+}
+
+.allocation-map-header h2 {
+  font-size: clamp(19px, 2.1vw, 29px);
+  font-weight: 430;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.allocation-map-header > p {
+  align-self: end;
+  max-width: 430px;
+  color: var(--allocation-muted);
+  font-size: 7px;
+  line-height: 1.55;
+  letter-spacing: 0.05em;
+}
+
+.allocation-actors {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid var(--allocation-rule);
+  background: rgba(243, 239, 229, 0.72);
+}
+
+.allocation-actors > span {
+  display: grid;
+  grid-template-columns: 24px auto;
+  grid-template-rows: auto auto;
+  column-gap: 9px;
+  padding: 9px 12px;
+  border-right: 1px solid var(--allocation-rule);
+  color: var(--allocation-muted);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.allocation-actors > span:last-child {
+  border-right: 0;
+}
+
+.allocation-actors i {
+  grid-row: 1 / span 2;
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 7px;
+  font-style: normal;
+}
+
+.allocation-actors b,
+.allocation-actors small {
+  font-size: 7px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+.allocation-actors small {
+  opacity: 0.58;
+}
+
+.allocation-actors > span.is-active {
+  background: var(--allocation-ink);
+  color: var(--allocation-paper);
+}
+
+.allocation-map-layers {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  border-bottom: 1px solid var(--allocation-rule);
+  color: var(--allocation-muted);
+  font-size: 7px;
+  letter-spacing: 0.07em;
+}
+
+.allocation-map-layers span {
+  padding: 8px 12px;
+  border-right: 1px solid var(--allocation-rule);
+}
+
+.allocation-map-layers span:last-child {
+  border-right: 0;
+}
+
+.allocation-map-frame .allocation-progress {
+  position: relative;
+  top: auto;
+  z-index: 2;
+  gap: 26px;
+  padding: 28px 22px 32px;
+  border: 0;
+  background: transparent;
+}
+
+.allocation-map-frame .allocation-progress button {
+  min-height: 96px;
+  padding: 12px;
+  border: 1px solid rgba(70, 66, 59, 0.6);
+  box-shadow: 0 10px 22px rgba(41, 39, 34, 0.045);
+}
+
+.allocation-map-frame .allocation-progress button::after {
+  right: -27px;
+  width: 26px;
+}
+
+.allocation-map-frame .allocation-progress button::before {
+  right: -27px;
+}
+
+.allocation-progress button strong,
+.allocation-progress button small {
+  display: block;
+}
+
+.allocation-progress button strong {
+  margin: 7px 0 9px;
+  font-family: var(--display);
+  font-size: clamp(14px, 1.3vw, 18px);
+  font-weight: 430;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.allocation-progress button small {
+  color: inherit;
+  font-size: 6px;
+  line-height: 1.35;
+  letter-spacing: 0.06em;
+}
+
+.allocation-feedback-loop {
+  display: grid;
+  grid-template-columns: auto minmax(50px, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 22px 12px;
+  border-top: 1px solid var(--allocation-rule);
+  color: var(--allocation-red);
+  font-size: 7px;
+  letter-spacing: 0.07em;
+}
+
+.allocation-feedback-loop i {
+  position: relative;
+  height: 13px;
+  border-bottom: 1px solid var(--allocation-red);
+}
+
+.allocation-feedback-loop i::before {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-bottom: 1px solid var(--allocation-red);
+  border-left: 1px solid var(--allocation-red);
+  content: "";
+  transform: rotate(45deg);
+}
+
+.allocation-feedback-loop b {
+  color: var(--allocation-muted);
+  font-weight: 400;
+}
+
+.allocation-evidence-stack span b {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin-top: 7px;
+  padding: 3px 5px;
+  border: 1px solid currentColor;
+  color: var(--allocation-muted);
+  font-size: 6px;
+  font-weight: 400;
+  letter-spacing: 0.055em;
+}
+
+.allocation-evidence-stack article:last-child span b {
+  color: var(--allocation-red);
+}
+
+.allocation-algorithm {
+  margin-top: 18px;
+  border: 1px solid var(--allocation-ink);
+  background: rgba(248, 245, 237, 0.78);
+}
+
+.allocation-algorithm summary {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 14px;
+  color: var(--allocation-ink);
+  cursor: pointer;
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 8px;
+  letter-spacing: 0.07em;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.allocation-algorithm summary::-webkit-details-marker {
+  display: none;
+}
+
+.allocation-algorithm summary span {
+  color: var(--allocation-red);
+}
+
+.allocation-algorithm[open] summary {
+  border-bottom: 1px solid var(--allocation-ink);
+  background: var(--allocation-ink);
+  color: var(--allocation-paper);
+}
+
+.allocation-algorithm ol {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.allocation-algorithm li {
+  min-height: 125px;
+  padding: 12px;
+  border-right: 1px solid var(--allocation-rule);
+}
+
+.allocation-algorithm li:last-child {
+  border-right: 0;
+}
+
+.allocation-algorithm li span,
+.allocation-algorithm li strong,
+.allocation-algorithm li small {
+  display: block;
+}
+
+.allocation-algorithm li span,
+.allocation-algorithm > p {
+  color: var(--allocation-red);
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 6px;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.allocation-algorithm li strong {
+  margin: 18px 0 8px;
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 430;
+  line-height: 1.2;
+}
+
+.allocation-algorithm li small {
+  color: var(--allocation-muted);
+  font-size: 7px;
+  line-height: 1.45;
+}
+
+.allocation-algorithm > p {
+  margin: 0;
+  padding: 9px 12px;
+  border-top: 1px solid var(--allocation-rule);
+  color: var(--allocation-muted);
+}
+
+.allocation-research-record {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.55fr) minmax(0, 1.45fr) auto;
+  gap: 24px;
+  align-items: start;
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid var(--allocation-ink);
+  background: rgba(248, 245, 237, 0.84);
+}
+
+.allocation-research-record header span,
+.allocation-research-record dt,
+.allocation-research-record button {
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 7px;
+  letter-spacing: 0.065em;
+  text-transform: uppercase;
+}
+
+.allocation-research-record header span,
+.allocation-research-record dt {
+  color: var(--allocation-red);
+}
+
+.allocation-research-record h3 {
+  margin: 16px 0 0;
+  font-family: var(--display);
+  font-size: 23px;
+  font-weight: 430;
+  line-height: 1.15;
+}
+
+.allocation-research-record dl {
+  margin: 0;
+  border-top: 1px solid var(--allocation-rule);
+}
+
+.allocation-research-record dl > div {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--allocation-rule);
+}
+
+.allocation-research-record dt,
+.allocation-research-record dd {
+  margin: 0;
+}
+
+.allocation-research-record dd {
+  color: var(--allocation-muted);
+  font-size: 9px;
+  line-height: 1.45;
+}
+
+.allocation-research-record button {
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--allocation-red);
+  background: var(--allocation-red);
+  color: var(--allocation-paper);
+  cursor: pointer;
+}
+
+.allocation-research-record button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.archive-status a {
+  color: inherit;
+  font-family: "SFMono-Regular", "Roboto Mono", ui-monospace, monospace;
+  font-size: 8px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .allocation-map-frame .allocation-progress {
+    grid-template-columns: repeat(5, minmax(150px, 1fr));
+    overflow-x: auto;
+  }
+
+  .allocation-map-header {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-map-layers {
+    display: none;
+  }
+
+  .allocation-feedback-loop {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-feedback-loop i {
+    display: none;
+  }
+
+  .allocation-algorithm ol {
+    grid-template-columns: 1fr;
+  }
+
+  .allocation-algorithm li {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--allocation-rule);
+  }
+
+  .allocation-research-record {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .allocation-actors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allocation-actors > span:nth-child(2) {
+    border-right: 0;
+  }
+
+  .allocation-actors > span:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--allocation-rule);
+  }
+
+  .allocation-research-record dl > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
