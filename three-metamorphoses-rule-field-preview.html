@@ -1117,12 +1117,45 @@
         .field-title h1 { font-size: clamp(40px, 12vw, 60px); }
         .field-title p { max-width: 290px; font-size: 11px; }
         .research-console { width: 100vw; }
-        .console-header { grid-template-columns: 1fr auto; padding: 0 12px; }
-        .console-header small { display: none; }
-        .console-tabs { justify-content: flex-start; gap: 8px; overflow-x: auto; }
-        .console-tabs button,
-        .console-close { font-size: 9px; }
-        .console-scroll { padding: 82px 20px 48px; }
+        .console-header {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) auto;
+          grid-template-rows: 32px auto;
+          align-items: center;
+          padding: 0 12px;
+        }
+        .console-header small {
+          display: block;
+          grid-column: 1;
+          grid-row: 1;
+          max-width: none;
+          font-size: 9px;
+        }
+        .console-tabs {
+          grid-column: 1 / 3;
+          grid-row: 2;
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 4px;
+          width: 100%;
+          padding: 4px 0 8px;
+          border-top: 1px solid var(--line);
+          overflow: visible;
+        }
+        .console-tabs button {
+          width: 100%;
+          min-height: 32px;
+          padding: 6px 4px;
+          font-size: 9px;
+          text-align: center;
+        }
+        .console-close {
+          grid-column: 2;
+          grid-row: 1;
+          font-size: 9px;
+          text-align: right;
+        }
+        .console-scroll { padding: 104px 20px 48px; }
         .section-lead { margin-left: 0; }
         .process-question { grid-template-columns: 1fr; gap: 12px; }
         .narrative-block { grid-template-columns: 1fr; gap: 12px; }
@@ -1483,7 +1516,7 @@
         <nav class="field-nav" aria-label="Project research">
           <button type="button" data-open-section="process" aria-expanded="false">Research</button>
           <button type="button" data-camera-toggle aria-pressed="false" aria-live="polite">Camera: off</button>
-          <a href="three-metamorphoses.html" data-field-exit>Exit</a>
+          <a href="works.html" data-field-exit>Exit</a>
         </nav>
 
         <div class="field-title">

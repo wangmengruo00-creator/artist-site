@@ -1386,6 +1386,9 @@
   .temporal-reader-switch button {
     min-width: 0;
     padding-inline: 6px;
+    white-space: normal;
+    line-height: 1.25;
+    font-size: 9px;
   }
 }
 

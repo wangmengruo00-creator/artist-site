@@ -33,6 +33,24 @@ button { color: inherit; }
   padding: 54px 0 32px;
 }
 
+.proto-back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+
+.proto-back-link:hover,
+.proto-back-link:focus-visible {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);

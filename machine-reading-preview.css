@@ -57,7 +57,7 @@ body.machine-reading-page {
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   min-height: 62px;
-  padding: 8px max(32px, calc((100vw - 1040px) / 2));
+  padding: 8px max(112px, calc((100vw - 1040px) / 2)) 8px max(32px, calc((100vw - 1040px) / 2));
   border-bottom: 1px solid var(--mr-ink);
   background: rgba(242, 238, 228, 0.94);
   backdrop-filter: blur(14px);
@@ -656,6 +656,8 @@ button.machine-reading-corpus-item { cursor: pointer; }
 }
 
 @media (max-width: 580px) {
+  .machine-reading-topbar { padding: 8px 96px 8px 14px; gap: 8px; }
+  .machine-reading-topbar > p { font-size: 7px; text-align: right; }
   .machine-reading-page main { width: min(100% - 24px, 1040px); }
   .machine-reading-intro { min-height: 0; padding: 44px 0 34px; }
   .machine-reading-intro h1 { max-width: 8ch; font-size: 32px; }

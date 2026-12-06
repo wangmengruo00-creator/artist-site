@@ -1030,6 +1030,18 @@ body[data-archive-view="network"] .archive-field-guide-network {
   .archive-topbar {
     min-height: 68px;
     padding: 10px 14px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .archive-status {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .archive-status > span {
+    display: none;
   }
 
   .archive-title-block {
