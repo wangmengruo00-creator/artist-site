@@ -4,7 +4,8 @@
 
   const SAMPLES = {
     G01: {
-      input: "../assets/skin-of-writing/11_generative-study/G01_input.png",
+      input: "../assets/skin-of-writing/11_generative-study/G01_input.jpg",
+      poster: "../assets/skin-of-writing/11_generative-study/G01_poster.jpg",
       video: "../assets/skin-of-writing/11_generative-study/G01_Trace.mp4",
       strip: "../assets/skin-of-writing/11_generative-study/V1_strip.jpg",
       en: {
@@ -43,7 +44,8 @@
       }
     },
     G02: {
-      input: "../assets/skin-of-writing/11_generative-study/G02_input.png",
+      input: "../assets/skin-of-writing/11_generative-study/G02_input.jpg",
+      poster: "../assets/skin-of-writing/11_generative-study/G02_poster.jpg",
       video: "../assets/skin-of-writing/11_generative-study/G02_Trace.mp4",
       strip: "../assets/skin-of-writing/11_generative-study/V2_strip.jpg",
       en: {
@@ -80,7 +82,8 @@
       }
     },
     G03: {
-      input: "../assets/skin-of-writing/11_generative-study/G03_input.png",
+      input: "../assets/skin-of-writing/11_generative-study/G03_input.jpg",
+      poster: "../assets/skin-of-writing/11_generative-study/G03_poster.jpg",
       video: "../assets/skin-of-writing/11_generative-study/G03_Trace.mp4",
       strip: "../assets/skin-of-writing/11_generative-study/V3_strip.jpg",
       en: {
@@ -202,6 +205,9 @@
 
     if (resetMedia) {
       videoEl.pause();
+      if (item.poster) {
+        videoEl.poster = item.poster;
+      }
       if (!videoEl.getAttribute("src") || videoEl.getAttribute("src") !== item.video) {
         videoEl.src = item.video;
         videoEl.load();
