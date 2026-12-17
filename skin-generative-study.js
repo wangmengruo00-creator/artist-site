@@ -65,7 +65,7 @@
           ["Cross-sample comparison", "Outer right curve is drawn downward (opposite to G01’s upward stroke); noted as a cross-sample comparison rather than an error relative to B1."],
           ["Surface result", "Despite reversed stroke direction and pressure shifts, the final revealed pixels closely match the input."]
         ],
-        reflection: "Some strokes went the opposite way from standard Chinese character stroke order. Even the changes in pressure felt reversed. Yet the marks still looked like mine."
+        reflection: "Some strokes moved in the opposite direction from how I had learned to write them. Even the changes in pressure felt reversed. Yet the marks still looked like mine."
       },
       zh: {
         inputAlt: "米白色纸面上的蓝色毛笔墨迹。",
@@ -78,7 +78,7 @@
           ["跨样本比较", "外侧右弧自上而下绘制（与 G01 的上行方向相反）；此项属于跨样本比较，不作为相对 B1 录像的错误编码。"],
           ["终态结果", "尽管笔顺与轻重变化与习惯相反，最终显现的墨迹仍与原图高度接近。"]
         ],
-        reflection: "有几笔跟汉字的笔画和书写顺序正好相反，连轻重的变化都像是倒过来了。可写完一看，还是像我的字。"
+        reflection: "有几笔跟我学的写法正好相反，连轻重的变化都像是倒过来了。可写完一看，还是像我的字。"
       }
     },
     G03: {

@@ -10,7 +10,7 @@
     >
     <link rel="stylesheet" href="../styles.css?v=20260916-1">
     <link rel="stylesheet" href="../skin-temporal-reader.css?v=20261206-1">
-    <link rel="stylesheet" href="../skin-generative-study.css?v=20261217-3">
+    <link rel="stylesheet" href="../skin-generative-study.css?v=20261217-6">
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -33,9 +33,9 @@
           <p class="skin-english-title">Embodied Writing as Material Trace</p>
           <p class="skin-project-meta">2025–present / 31.5 × 16 cm</p>
           <p class="skin-project-summary">
-            A research project in two linked experiments: a hand-bound artist book developed
-            from calligraphy learning, and a computational study of what static traces reveal
-            or conceal about embodied writing.
+            Beginning with a calligraphy practice in 2025, this project moves from a hand-bound
+            artist book about bodily memory to two computational studies asking what machines read
+            in—and invent from—the finished ink trace.
           </p>
         </header>
 
@@ -46,10 +46,10 @@
         </figure>
 
         <aside class="project-quick-read" aria-label="Project at a glance">
-          <div><span>Focus</span><p>How embodied writing persists through pressure, correction, rhythm and material residue.</p></div>
-          <div><span>Existing work</span><p>A completed hand-bound artist book with documented source material, process and a full reading.</p></div>
-          <div><span>Method</span><p>Material translation is compared with static image processing and three controlled moving-image records.</p></div>
-          <div><span>Status</span><p>The book is complete; the computational and temporal comparison remains a bounded pilot study.</p></div>
+          <div><span>Focus</span><p>How bodily memory persists in discarded practice sheets—and what happens when machines read or imagine those traces.</p></div>
+          <div><span>Experiment 01</span><p>A completed hand-bound artist book built from calligraphy practice paper, ink, and layered fragments.</p></div>
+          <div><span>Experiment 02–03</span><p>Static image analysis, overhead video comparison, and generative reconstruction tests.</p></div>
+          <div><span>Status</span><p>The book is complete; the machine reading and generative reconstruction studies remain bounded pilots.</p></div>
         </aside>
 
         <nav class="skin-experiment-nav" aria-label="Skin of Writing experiments">
@@ -76,6 +76,12 @@
           </a>
         </nav>
 
+        <nav class="skin-sticky-jump" aria-label="Jump to experiment">
+          <a href="#experiment-01">01 · The Book</a>
+          <a href="#machine-study-title">02 · Machine Reading</a>
+          <a href="#experiment-03">03 · Machine Imagining</a>
+        </nav>
+
         <section class="skin-intro skin-chapter-intro skin-chapter-intro-book" id="experiment-01" aria-labelledby="skin-intro-title">
           <div>
             <p class="eyebrow">Experiment / 01</p>
@@ -85,29 +91,15 @@
           </div>
           <div class="skin-intro-copy">
             <p>
-              The project starts from ordinary practice residues: repetition, correction,
-              pressure changes, and incomplete attempts. The residue is not treated as waste
-              but as data for memory.
+              I began practising calligraphy in 2025. After a break of several months, I picked up
+              the brush again. I could no longer explain every movement, yet my hand seemed to
+              remember—how to begin, turn, press, lift, and move at speed.
             </p>
             <p>
-              After interruption, the hand was able to recover timing, wrist relation, and
-              pressure transitions before language could recover them as clear instructions.
-              This shift from “I remember by saying it” to “the body remembers in action”
-              is the core turn of the study.
-            </p>
-            <p>
-              Skin of Writing grew from a calligraphy practice begun in 2025. After pausing
-              for two to three months, I returned to the brush and found that movements I
-              could no longer fully explain were still present in my hand. The mind had
-              forgotten parts of the instruction, but the body remembered how to begin,
-              turn, press, lift, and move at speed.
-            </p>
-            <p>
-              I began to reconsider the discarded sheets produced during learning. Their
-              repetitions, mistakes, corrections, and changes in pressure recorded not simply
-              what I had written, but how the body had learned. By cutting, enlarging, layering,
-              and reassembling these materials, writing shifted from language into line,
-              density, texture, and surface.
+              I started looking differently at the sheets I had been throwing away. Their
+              repetitions, mistakes, corrections, and changes in pressure held what the hand had
+              learned. By cutting, enlarging, layering, and hand-binding these papers, writing
+              shifted from language into line, density, texture, and surface.
             </p>
             <dl class="skin-metadata">
               <div><dt>Year</dt><dd>2025–present</dd></div>
@@ -290,64 +282,56 @@
             </div>
             <h2 id="machine-study-title">Machine Reading the Line</h2>
             <p>
-              A computational extension of <em>Skin of Writing</em>: static traces are read as
-              pixels and geometry, then checked against moving-image evidence and the artist’s
-              embodied account.
+              I wondered what a machine might see in the same marks. Could it recognise the
+              movements I remembered making? After the book was finished, I turned to static
+              image analysis and overhead video to see what remains legible—and what is lost—when
+              a trace is read as pixels and geometry.
             </p>
           </header>
 
-          <div class="skin-machine-subchapter">
-            <p class="eyebrow">Why Machine and Video are Used</p>
-            <div>
-              <h3>Temporal separation, not replacement</h3>
-              <p>Moving-image analysis and geometric reading are added after the object exists. They separate the final surface from the writing event and help mark what is not directly visible.</p>
-              <p>They remain tools for annotation, not the sole standard of artistic or calligraphic judgment.</p>
-            </div>
-          </div>
-
           <div class="skin-section-heading skin-machine-question-heading">
-            <p class="eyebrow">Research Question / Computational Translation</p>
+            <p class="eyebrow">Research Question</p>
             <div>
               <h3>How Does a Machine Understand a Line?</h3>
               <p class="skin-machine-intro">
-                Rather than generating new images, the experiment asks what remains legible—and
-                what is lost—when an embodied trace is reduced to pixels, edges, and geometry.
+                Does a computationally recognised line correspond to the action remembered by the body?
               </p>
             </div>
           </div>
 
           <div class="skin-machine-content">
-            <div class="skin-machine-method">
-              <p class="skin-machine-question">
-                Does a computationally recognised line correspond to the action remembered by the body?
-              </p>
+            <details class="skin-p2-details">
+              <summary>Method, evidence rule &amp; reading guide</summary>
+              <div class="skin-p2-details-body">
+                <div class="skin-machine-method">
+                  <ol class="skin-machine-pipeline" aria-label="Machine, video, and embodied evidence process">
+                    <li><span>01</span><strong>Verified trace</strong><small>Authorship, learning stage, and source conditions</small></li>
+                    <li><span>02</span><strong>Static image description</strong><small>Threshold, edge, skeleton, endpoint, and junction</small></li>
+                    <li><span>03</span><strong>Temporal comparison</strong><small>A continues · B stops · C returns</small></li>
+                    <li><span>04</span><strong>Embodied interpretation</strong><small>The writer distinguishes composure, broken qi, and retracing</small></li>
+                  </ol>
+                </div>
 
-              <ol class="skin-machine-pipeline" aria-label="Machine, video, and embodied evidence process">
-                <li><span>01</span><strong>Verified trace</strong><small>Authorship, learning stage, and source conditions</small></li>
-                <li><span>02</span><strong>Static image description</strong><small>Threshold, edge, skeleton, endpoint, and junction</small></li>
-                <li><span>03</span><strong>Temporal comparison</strong><small>A continues · B stops · C returns</small></li>
-                <li><span>04</span><strong>Embodied interpretation</strong><small>The writer distinguishes composure, broken qi, and retracing</small></li>
-              </ol>
-            </div>
+                <p class="skin-machine-evidence-note">
+                  <strong>Evidence rule</strong>
+                  A scan enters the study only after its authorship, learning stage, and scanning conditions have been verified. Moving-image analysis and geometric reading remain tools for annotation, not the sole standard of calligraphic judgment.
+                </p>
 
-            <p class="skin-machine-evidence-note">
-              <strong>Evidence rule</strong>
-              A scan enters the study only after its authorship, learning stage, and scanning conditions have been verified.
-            </p>
-
-            <aside class="skin-machine-reading-guide" aria-labelledby="machine-reading-guide-title">
-              <div>
-                <p class="eyebrow">Reading guide</p>
-                <h3 id="machine-reading-guide-title">How to read these images</h3>
-                <p>This geometric reader describes relationships between pixels; it is not an aesthetic model. A trained vision model may learn to call a trace heavy or rigid, but that remains a judgement about appearance—not proof of how the trace was made.</p>
+                <aside class="skin-machine-reading-guide" aria-labelledby="machine-reading-guide-title">
+                  <div>
+                    <p class="eyebrow">Reading guide</p>
+                    <h3 id="machine-reading-guide-title">How to read these images</h3>
+                    <p>This geometric reader describes relationships between pixels; it is not an aesthetic model. A trained vision model may learn to call a trace heavy or rigid, but that remains a judgement about appearance—not proof of how the trace was made.</p>
+                  </div>
+                  <dl>
+                    <div><dt><i class="skin-guide-ink" aria-hidden="true"></i>Black</dt><dd>Original ink trace</dd></div>
+                    <div><dt><i class="skin-guide-line" aria-hidden="true"></i>Blue</dt><dd>Machine centreline</dd></div>
+                    <div><dt><i class="skin-guide-end" aria-hidden="true"></i>Circle</dt><dd>Detected endpoint</dd></div>
+                    <div><dt><i class="skin-guide-junction" aria-hidden="true"></i>Square</dt><dd>Detected junction</dd></div>
+                  </dl>
+                </aside>
               </div>
-              <dl>
-                <div><dt><i class="skin-guide-ink" aria-hidden="true"></i>Black</dt><dd>Original ink trace</dd></div>
-                <div><dt><i class="skin-guide-line" aria-hidden="true"></i>Blue</dt><dd>Machine centreline</dd></div>
-                <div><dt><i class="skin-guide-end" aria-hidden="true"></i>Circle</dt><dd>Detected endpoint</dd></div>
-                <div><dt><i class="skin-guide-junction" aria-hidden="true"></i>Square</dt><dd>Detected junction</dd></div>
-              </dl>
-            </aside>
+            </details>
 
             <header class="skin-machine-subchapter" aria-labelledby="static-reading-title">
               <p class="eyebrow">01 / Static Surface Reading</p>
@@ -681,7 +665,10 @@
             </div>
           </section>
 
-            <section class="skin-evidence-chain" aria-labelledby="skin-evidence-chain-title">
+            <details class="skin-p2-details">
+              <summary>Full evidence chain, static boundary table &amp; interpretive limits</summary>
+              <div class="skin-p2-details-body">
+                <section class="skin-evidence-chain" aria-labelledby="skin-evidence-chain-title">
               <div>
                 <p class="eyebrow">Evidence trail</p>
                 <h3 id="skin-evidence-chain-title">One documented chain: Take C in temporal sequence + static outcome</h3>
@@ -768,12 +755,14 @@
                 <h3>What can only be proposed</h3>
                 <p>Possible pressure change, overlap, correction, accumulation, and deviation.</p>
               </article>
-              <article class="skin-interpretation-cell">
-                <p class="eyebrow">Requires context</p>
-                <h3>What pixels alone cannot establish</h3>
-                <p>The action that caused a visual quality, felt <em>qi kou</em>, intention, composure, or why the writer experiences a character as alive, heavy, or rigid.</p>
-              </article>
-            </div>
+                  <article class="skin-interpretation-cell">
+                    <p class="eyebrow">Requires context</p>
+                    <h3>What pixels alone cannot establish</h3>
+                    <p>The action that caused a visual quality, felt <em>qi kou</em>, intention, composure, or why the writer experiences a character as alive, heavy, or rigid.</p>
+                  </article>
+                </div>
+              </div>
+            </details>
 
             <section class="skin-phase-two" aria-labelledby="skin-phase-two-title">
               <header class="skin-phase-two-heading">
@@ -807,7 +796,10 @@
                 </div>
               </div>
 
-              <section class="skin-phase-one-ledger" aria-labelledby="skin-phase-one-ledger-title">
+              <details class="skin-p2-details">
+                <summary>Phase 1 data ledger &amp; staged evidence audit</summary>
+                <div class="skin-p2-details-body">
+                  <section class="skin-phase-one-ledger" aria-labelledby="skin-phase-one-ledger-title">
                 <header>
                   <div>
                     <p class="eyebrow">Phase 1 / Recorded evidence</p>
@@ -869,12 +861,14 @@
                     <p>Adds situated evidence of feeling and intention. The account is attributed to the maker rather than presented as a machine inference.</p>
                   </li>
                 </ol>
-                <div class="skin-phase-two-method-notes">
-                  <p><span>Variable</span><strong>Evidence available to the reader</strong><small>trace → trace + video → trace + video + creator account</small></p>
-                  <p><span>Unit of analysis</span><strong>Individual claims and revisions</strong><small>observation / inference / unsupported attribution</small></p>
-                  <p><span>Current validity</span><strong>Exploratory and non-blind</strong><small>three cases, fixed order, one conversation; model identity was not captured</small></p>
+                    <div class="skin-phase-two-method-notes">
+                      <p><span>Variable</span><strong>Evidence available to the reader</strong><small>trace → trace + video → trace + video + creator account</small></p>
+                      <p><span>Unit of analysis</span><strong>Individual claims and revisions</strong><small>observation / inference / unsupported attribution</small></p>
+                      <p><span>Current validity</span><strong>Exploratory and non-blind</strong><small>three cases, fixed order, one conversation; model identity was not captured</small></p>
+                    </div>
+                  </section>
                 </div>
-              </section>
+              </details>
 
               <div class="skin-phase-two-dataset-note">
                 <span>Phase 2A / Exploratory design probes</span>
@@ -1172,9 +1166,10 @@
             <summary>Method &amp; Documentation</summary>
             <div class="skin-gen-archive-body">
               <div>
-                <p><strong>Pilot scope &amp; format:</strong> Exploratory pilot · 3 reconstructions (G01, G02, G03 out of 9 planned open-generation runs; earlier diffusion runs paused). Each output is an 8 s, 900 × 900, 30 fps silent MP4.</p>
+                <p><strong>Pilot scope &amp; format:</strong> Exploratory pilot · 3 reconstructions (G01, G02, G03 out of 9 planned open-generation runs; earlier diffusion-based protocols were proposed but not conducted). Each output is an 8 s, 900 × 900, 30 fps silent MP4.</p>
                 <p><strong>Model &amp; protocol:</strong> Three independent sessions using GPT-6.3 Astra via Codex (one run per image). Rather than a native diffusion video model, each session wrote and compiled local rendering code (Objective-C++, Swift, C++).</p>
-                <p><strong>Identical prompt:</strong> “Generate a video showing how the marks in this image might have been formed. Use only this image as source material, no other chats, files as references or online services.”</p>
+                <p><strong>Core prompt:</strong> “Generate a video showing how the marks in this image might have been formed.”</p>
+                <p><strong>Output &amp; constraints:</strong> Each session was instructed to use only the single input image as source material—without referencing other chats, external files, or online services—and to render an 8 s, 900 × 900, 30 fps silent MP4 locally.</p>
                 <p><strong>Mechanism:</strong> Each program samples nearby blank paper to mask unpainted areas, moves a procedurally drawn 2D brush along inferred paths, and progressively reveals the original photographed pixels.</p>
               </div>
               <div>
@@ -1203,7 +1198,7 @@
       </article>
     </main>
     <script src="../skin-temporal-reader.js?v=20260815-abc-1"></script>
-    <script src="../skin-generative-study.js?v=20261217-5"></script>
-    <script src="../language.js?v=20261217-4"></script>
+    <script src="../skin-generative-study.js?v=20261217-6"></script>
+    <script src="../language.js?v=20261217-6"></script>
   </body>
 </html>
