@@ -567,28 +567,22 @@
     "the same final image surface can hide distinct temporal structures.": "同样的最终墨迹可隐藏不同的时间结构。",
     "intention, pressure profile, or calligraphic quality ranking.": "意图、压力变化轨迹，或书法品质的高低排序。",
     "A / B / C figures are from final-frame crops rather than matched scan controls. This is a pilot observation only: the representation exposes a specific limitation in separating temporal action, not a claim of statistical calligraphic quality.": "A / B / C 图像来自录像最终帧裁切而非受控扫描。该条目仅为一次试验观察，说明几何化表达在分离时间性书写行为方面有其局限，而非书法质量的统计性断言。",
-    "Experiment / 03": "实验 / 03",
+    "Experiment 03": "实验 03",
     "Machine Imagining the Line": "机器如何想象线条的形成",
     "Generative reconstruction · Coding · Misreading": "生成重构 · 差异编码 · 误读",
-    "Exploratory pilot · 3 reconstructions": "探索性试验 · 3 组重构",
-    "Experiment / 03 · Exploratory pilot · 3 reconstructions": "实验 / 03 · 探索性试验 · 3 组重构",
-    "What happens when a machine is asked to imagine how a trace was made?": "当机器被要求想象一道痕迹是如何形成的，会发生什么？",
-    "After exploring what machines could read from my writing, I became curious about what they might invent. I gave a multimodal system three finished traces—without showing the original gestures or conditions—and asked it to reconstruct how they might have been formed.": "在测试完机器能从我的字迹里读出什么之后，我开始好奇：如果把真实动作藏起来，机器会如何“发明”书写的过程？我只把三张完成的静态痕迹交给系统，请它各自生成一段形成过程的影像。",
-    "02 / The Reconstruction": "02 / 机器重构",
+    "What would you think I did if I showed you only what was left on the paper?": "如果我只给你看纸上留下的痕迹，你会猜我是怎么写的？",
+    "I tried this with a machine. I showed it three finished traces, one at a time, and kept the recordings to myself.": "我把这个问题交给了机器。一次给它看一张写完的字，没给它看我写字的录像。",
     "Original Trace": "原始静态痕迹",
     "Machine Reconstruction": "机器生成的形成过程",
     "Replay": "重播",
-    "03 / Reveal the Process": "03 / 揭示真实过程",
+    "Evidence & timing": "差异编码与时序明细",
     "Condition": "真实条件",
-    "Coding": "差异编码",
-    "Coding & timing log": "差异编码与时序明细",
-    "04 / Artist’s Reflection": "04 / 创作者反思",
-    "Edited first-person reflection (separated from technical notes below)": "经编辑的第一人称转述（与下方技术说明分开呈现）",
-    "05 / Towards Machine as Mirror": "05 / 走向《机器作为镜子》",
-    "I began by asking what the body leaves behind.": "我最初想知道的是身体在纸上留下了什么。",
-    "When I handed my finished traces to another system and asked it to guess how they were written, its guesses—and its mistakes—forced me to articulate habits of grip, pause and sequence I rarely notice while writing.": "而当我把写完的结果交给另一个系统、请它去猜测我是如何写出来的，它的每一次猜测与误读，反而逼着我去辨认自己平时很少意识到的握姿、停顿与顺序。",
+    "Observation": "观察摘要",
+    "Towards Machine as Mirror": "走向《机器作为镜子》",
+    "It felt like showing someone a finished piece and asking them to guess what I did.": "这有点像把结果拿给别人看，让对方猜我是怎么做的。",
+    "Watching the machine’s guesses, I found myself explaining how I move the brush.": "看着机器猜，我开始说起自己平时是怎么运笔的。",
     "What might I discover about my own practice through a machine’s misreading of it?": "通过机器对我的误读，我还能重新发现自己实践中的什么？",
-    "06 / Method & Documentation": "06 / 方法说明与公开档案",
+    "Method & Documentation": "方法说明与公开档案",
     "Close ×": "关闭 ×"
   } : {};
 
@@ -1757,7 +1751,7 @@
     const walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT);
     let node;
     while ((node = walker.nextNode())) {
-      if (node.parentElement?.closest("script, style, .language-toggle, .mobile-menu-toggle")) continue;
+      if (node.parentElement?.closest("script, style, .language-toggle, .mobile-menu-toggle, [data-gen-play], [data-gen-reveal-btn], [data-gen-mobile-toggle], [data-gen-reveal-panel], [data-gen-fallback]")) continue;
       if (!originals.has(node)) originals.set(node, node.nodeValue);
       const original = originals.get(node);
       node.nodeValue = language === "zh-CN" ? translatedText(original, language) : original;
@@ -1786,6 +1780,7 @@
     });
 
     document.querySelectorAll("[data-mobile-menu-toggle]").forEach(syncMobileMenuButton);
+    window.dispatchEvent(new CustomEvent("skin:languagechange", { detail: { language } }));
   }
 
   function addToggle() {
@@ -1915,7 +1910,7 @@
     const hasRelevantAddition = mutations.some((mutation) =>
       [...mutation.addedNodes].some((node) => {
         const element = node.nodeType === Node.ELEMENT_NODE ? node : mutation.target;
-        return !element.closest?.(".language-toggle, .mobile-menu-toggle, script, style");
+        return !element.closest?.(".language-toggle, .mobile-menu-toggle, script, style, [data-gen-play], [data-gen-reveal-btn], [data-gen-mobile-toggle], [data-gen-reveal-panel], [data-gen-fallback]");
       })
     );
     if (!hasRelevantAddition) return;

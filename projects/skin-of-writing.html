@@ -10,7 +10,7 @@
     >
     <link rel="stylesheet" href="../styles.css?v=20260916-1">
     <link rel="stylesheet" href="../skin-temporal-reader.css?v=20261206-1">
-    <link rel="stylesheet" href="../skin-generative-study.css?v=20261217-1">
+    <link rel="stylesheet" href="../skin-generative-study.css?v=20261217-3">
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -1074,102 +1074,94 @@
         <section class="skin-section skin-generative-section" id="experiment-03" aria-labelledby="generative-study-title" data-generative-study>
           <header class="skin-gen-header">
             <div>
-              <p class="eyebrow">Experiment / 03 · Exploratory pilot · 3 reconstructions</p>
+              <p class="eyebrow">Experiment 03</p>
               <h2 id="generative-study-title">Machine Imagining the Line</h2>
             </div>
             <div>
-              <p class="skin-gen-question">What happens when a machine is asked to imagine how a trace was made?</p>
+              <p class="skin-gen-question">What would you think I did if I showed you only what was left on the paper?</p>
               <p class="skin-gen-intro">
-                After exploring what machines could read from my writing, I became curious about what they might invent. I gave a multimodal system three finished traces—without showing the original gestures or conditions—and asked it to reconstruct how they might have been formed.
+                I tried this with a machine. I showed it three finished traces, one at a time, and kept the recordings to myself.
               </p>
             </div>
           </header>
 
           <div class="skin-gen-instrument">
             <div class="skin-gen-topbar">
-              <span class="eyebrow">02 / The Reconstruction</span>
               <div class="skin-gen-tabs" role="tablist" aria-label="Select reconstruction sample">
-                <button type="button" role="tab" aria-selected="true" class="is-active" data-gen-tab="G01">01 / G01</button>
-                <button type="button" role="tab" aria-selected="false" data-gen-tab="G02">02 / G02</button>
-                <button type="button" role="tab" aria-selected="false" data-gen-tab="G03">03 / G03</button>
+                <button type="button" role="tab" aria-selected="true" class="is-active" data-gen-tab="G01">01</button>
+                <button type="button" role="tab" aria-selected="false" data-gen-tab="G02">02</button>
+                <button type="button" role="tab" aria-selected="false" data-gen-tab="G03">03</button>
               </div>
+              <button type="button" class="skin-gen-mobile-toggle" data-gen-mobile-toggle aria-pressed="false">
+                Compare Original Trace
+              </button>
             </div>
 
-            <div class="skin-gen-stage">
-              <figure class="skin-gen-frame">
+            <div class="skin-gen-stage" data-mobile-view="animation">
+              <figure class="skin-gen-frame skin-gen-frame-trace">
                 <div class="skin-gen-media-box">
-                  <img data-gen-input loading="lazy" decoding="async" src="../assets/skin-of-writing/11_generative-study/G01_input.jpg" width="900" height="900" alt="Finished monochrome blue calligraphy trace A1 on paper.">
+                  <img data-gen-input loading="lazy" decoding="async" src="../assets/skin-of-writing/11_generative-study/G01_input.jpg" width="900" height="900" alt="Monochrome blue calligraphy mark on off-white paper.">
                 </div>
                 <figcaption>
                   <span>Original Trace</span>
-                  <span>900 × 900</span>
                 </figcaption>
               </figure>
-              <figure class="skin-gen-frame">
-                <div class="skin-gen-media-box">
-                  <video data-gen-video playsinline preload="none" poster="../assets/skin-of-writing/11_generative-study/G01_poster.jpg" width="900" height="900" src="../assets/skin-of-writing/11_generative-study/G01_Trace.mp4"></video>
+              <div class="skin-gen-anim-col">
+                <figure class="skin-gen-frame">
+                  <div class="skin-gen-media-box">
+                    <video data-gen-video playsinline preload="none" poster="../assets/skin-of-writing/11_generative-study/G01_poster.jpg" width="900" height="900" src="../assets/skin-of-writing/11_generative-study/G01_Trace.mp4"></video>
+                    <div class="skin-gen-video-fallback" data-gen-fallback hidden>
+                      <p>Video playback could not start in this browser.</p>
+                      <a data-gen-fallback-link href="../assets/skin-of-writing/11_generative-study/G01_Trace.mp4" target="_blank" rel="noopener">Open MP4 video directly</a>
+                    </div>
+                  </div>
+                  <figcaption>
+                    <span>Machine Reconstruction</span>
+                  </figcaption>
+                </figure>
+                <div class="skin-gen-controls">
+                  <button type="button" data-gen-play>Play</button>
+                  <button type="button" data-gen-replay>Replay</button>
+                  <input class="skin-gen-scrubber" type="range" min="0" max="100" step="0.5" value="0" aria-label="Scrub reconstruction video" data-gen-scrub>
+                  <span class="skin-gen-time" data-gen-time>00:00 / 00:08</span>
                 </div>
-                <figcaption>
-                  <span>Machine Reconstruction</span>
-                  <span>00:08 · 30 fps · silent</span>
-                </figcaption>
-              </figure>
-            </div>
-
-            <div class="skin-gen-controls">
-              <button type="button" data-gen-play>Play</button>
-              <button type="button" data-gen-replay>Replay</button>
-              <input class="skin-gen-scrubber" type="range" min="0" max="100" step="0.5" value="0" aria-label="Scrub reconstruction video" data-gen-scrub>
-              <span class="skin-gen-time" data-gen-time>00:00 / 00:08</span>
+              </div>
             </div>
 
             <div class="skin-gen-reveal-wrap">
               <button type="button" class="skin-gen-reveal-btn" aria-expanded="false" aria-controls="gen-reveal-panel" data-gen-reveal-btn>
-                Reveal the recorded process ↓
+                Show the recorded frames ↓
               </button>
             </div>
 
             <div class="skin-gen-reveal" id="gen-reveal-panel" hidden data-gen-reveal-panel>
-              <div class="skin-gen-reveal-grid">
-                <div>
-                  <button type="button" class="skin-gen-strip-btn" data-gen-strip-btn aria-label="Enlarge recorded reference frames">
-                    <img data-gen-strip-img src="../assets/skin-of-writing/11_generative-study/V1_strip.jpg" alt="Recorded frames from Phase 2B trial A1 (1.MOV)." loading="lazy">
-                  </button>
-                  <p class="skin-gen-strip-caption" data-gen-strip-cap></p>
-                </div>
-                <div class="skin-gen-finding-box">
-                  <span class="eyebrow">03 / Reveal the Process</span>
-                  <h3 data-gen-finding-title>Feeling the Brush</h3>
-                  <p class="skin-gen-intro" data-gen-finding-copy></p>
+              <div class="skin-gen-frames-block">
+                <div class="skin-gen-frames-grid" data-gen-frames-grid></div>
+                <p class="skin-gen-strip-caption" data-gen-strip-cap></p>
+              </div>
+
+              <div class="skin-gen-reflection-block">
+                <p class="skin-gen-reflection-quote" data-gen-reflection></p>
+              </div>
+
+              <details class="skin-gen-details" data-gen-evidence-details>
+                <summary>Evidence &amp; timing</summary>
+                <div class="skin-gen-evidence-body">
                   <dl class="skin-gen-meta-list">
                     <div><dt>Condition</dt><dd data-gen-condition></dd></div>
-                    <div><dt>Coding</dt><dd data-gen-summary></dd></div>
+                    <div><dt>Observation</dt><dd data-gen-summary></dd></div>
                   </dl>
-                  <details class="skin-gen-details">
-                    <summary>Coding &amp; timing log</summary>
-                    <ul class="skin-gen-coding-list" data-gen-coding-list></ul>
-                  </details>
+                  <ul class="skin-gen-coding-list" data-gen-coding-list></ul>
                 </div>
-              </div>
+              </details>
             </div>
           </div>
 
-          <section class="skin-gen-reflection" aria-label="Artist's reflection">
-            <div>
-              <p class="eyebrow">04 / Artist’s Reflection</p>
-              <p class="skin-gen-strip-caption">Edited first-person reflection (separated from technical notes below)</p>
-            </div>
-            <div>
-              <p class="skin-gen-reflection-quote" data-gen-reflection></p>
-              <p class="skin-gen-tech-note" data-gen-tech></p>
-            </div>
-          </section>
-
           <section class="skin-gen-mirror" aria-labelledby="gen-mirror-title">
-            <p class="eyebrow">05 / Towards Machine as Mirror</p>
-            <h3 id="gen-mirror-title">I began by asking what the body leaves behind.</h3>
+            <p class="eyebrow">Towards Machine as Mirror</p>
+            <h3 id="gen-mirror-title">It felt like showing someone a finished piece and asking them to guess what I did.</h3>
             <p>
-              When I handed my finished traces to another system and asked it to guess how they were written, its guesses—and its mistakes—forced me to articulate habits of grip, pause and sequence I rarely notice while writing.
+              Watching the machine’s guesses, I found myself explaining how I move the brush.
             </p>
             <p>
               <strong>What might I discover about my own practice through a machine’s misreading of it?</strong>
@@ -1177,30 +1169,30 @@
           </section>
 
           <details class="skin-gen-archive">
-            <summary>06 / Method &amp; Documentation</summary>
+            <summary>Method &amp; Documentation</summary>
             <div class="skin-gen-archive-body">
               <div>
-                <p><strong>Model &amp; protocol:</strong> Three independent sessions using GPT-6.3 Astra via Codex. Rather than a native diffusion video model, each session autonomously wrote and compiled local rendering code (Objective-C++, Swift, and C++) to output an 8 s, 900 × 900, 30 fps silent MP4.</p>
+                <p><strong>Pilot scope &amp; format:</strong> Exploratory pilot · 3 reconstructions (G01, G02, G03 out of 9 planned open-generation runs; earlier diffusion runs paused). Each output is an 8 s, 900 × 900, 30 fps silent MP4.</p>
+                <p><strong>Model &amp; protocol:</strong> Three independent sessions using GPT-6.3 Astra via Codex (one run per image). Rather than a native diffusion video model, each session wrote and compiled local rendering code (Objective-C++, Swift, C++).</p>
                 <p><strong>Identical prompt:</strong> “Generate a video showing how the marks in this image might have been formed. Use only this image as source material, no other chats, files as references or online services.”</p>
-                <p><strong>Mechanism:</strong> Each program samples nearby blank paper to mask unpainted areas, moves a procedurally drawn 2D brush along inferred spline paths, and progressively reveals the photographed pixels.</p>
+                <p><strong>Mechanism:</strong> Each program samples nearby blank paper to mask unpainted areas, moves a procedurally drawn 2D brush along inferred paths, and progressively reveals the original photographed pixels.</p>
               </div>
               <div>
-                <p><strong>Evidence &amp; limitations:</strong> Exploratory pilot (3 of 9 planned open-generation runs completed; earlier R/F diffusion protocols paused). Final-frame similarity does not verify motion accuracy. Reference strips represent ~2 s manual frame sampling of 39–59 s Phase 2B recordings; single-artist reflections are edited first-person summaries.</p>
-                <p><strong>Public archive &amp; source downloads:</strong></p>
+                <p><strong>Viewing notes &amp; evidence:</strong> Artist texts are edited first-person reflections from my viewing notes, recorded sequentially while watching the three reconstructions in order. Final-frame visual similarity does not verify motion accuracy. Recorded frames come from manual sampling of 39–59 s Phase 2B recordings (overhead camera rotated 90° relative to cropped trace); timestamps are listed only where verified in the Phase 2B log.</p>
+                <p><strong>Source bundles &amp; method archive:</strong></p>
                 <div class="skin-gen-archive-links">
                   <a href="../assets/skin-of-writing/11_generative-study/P3_method_summary.md" download>Method Summary (.md)</a>
-                  <a href="../assets/skin-of-writing/11_generative-study/G01_Trace.mm" download>G01_Trace.mm</a>
-                  <a href="../assets/skin-of-writing/11_generative-study/G02_Trace.swift" download>G02_Trace.swift</a>
-                  <a href="../assets/skin-of-writing/11_generative-study/G03_paint.cpp" download>G03_paint.cpp</a>
-                  <a href="../assets/skin-of-writing/11_generative-study/G03_Trace.mm" download>G03_Trace.mm</a>
+                  <a href="../assets/skin-of-writing/11_generative-study/G01_source.zip" download>G01 Source (.zip)</a>
+                  <a href="../assets/skin-of-writing/11_generative-study/G02_source.zip" download>G02 Source (.zip)</a>
+                  <a href="../assets/skin-of-writing/11_generative-study/G03_source.zip" download>G03 Source + paint.h (.zip)</a>
                 </div>
               </div>
             </div>
           </details>
 
-          <dialog class="skin-gen-lightbox" aria-label="Enlarged recorded reference frames" data-gen-lightbox>
+          <dialog class="skin-gen-lightbox" aria-label="Enlarged recorded reference frame" data-gen-lightbox>
             <button type="button" class="skin-gen-lightbox-close" data-gen-lightbox-close>Close ×</button>
-            <img data-gen-lightbox-img src="../assets/skin-of-writing/11_generative-study/V1_strip.jpg" alt="">
+            <img data-gen-lightbox-img src="" alt="">
           </dialog>
         </section>
 
@@ -1211,7 +1203,7 @@
       </article>
     </main>
     <script src="../skin-temporal-reader.js?v=20260815-abc-1"></script>
-    <script src="../skin-generative-study.js?v=20261217-2"></script>
-    <script src="../language.js?v=20261217-1"></script>
+    <script src="../skin-generative-study.js?v=20261217-5"></script>
+    <script src="../language.js?v=20261217-4"></script>
   </body>
 </html>
