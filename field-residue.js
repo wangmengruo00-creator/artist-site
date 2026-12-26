@@ -822,7 +822,10 @@
       else level = "low";
     }
 
-    cameraDebug.textContent = `camera: ${level}`;
+    const nextText = `camera: ${level}`;
+    if (cameraDebug.textContent !== nextText) {
+      cameraDebug.textContent = nextText;
+    }
   };
 
   const draw = () => {

@@ -625,7 +625,13 @@
     URL.revokeObjectURL(url);
   });
 
-  new MutationObserver(updateLanguage).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  let lastObservedLang = language();
+  new MutationObserver(() => {
+    const nextLang = language();
+    if (nextLang === lastObservedLang) return;
+    lastObservedLang = nextLang;
+    updateLanguage();
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   panel.hidden = false;
   panel.dataset.studyEnabled = "true";
   resetRun("notStarted");
