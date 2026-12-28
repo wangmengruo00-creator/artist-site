@@ -11804,6 +11804,130 @@ html.is-structure-mode .research-index-row[data-struct-spec]::after {
   background: rgba(234, 231, 224, 0.9);
 }
 
+/* =========================================================
+ * Unified Sound Toggle + Practice & Learning + Project Footer Nav
+ * ========================================================= */
+.sound-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 0;
+  margin-left: 2px;
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.sound-toggle-btn:hover,
+.sound-toggle-btn.is-on {
+  color: var(--text);
+}
+
+.sound-toggle-btn.is-on .structure-dot {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Practice & Learning — Unified Swiss Left Axis & Oxidized Vermilion Accents */
+.learning-page-section .learning-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: clamp(44px, 6vw, 72px);
+}
+
+.learning-page-section .learning-heading h1 {
+  margin: 0;
+  font-size: clamp(38px, 4.6vw, 58px);
+  font-weight: 340;
+  letter-spacing: -0.032em;
+  line-height: 1.04;
+}
+
+.learning-page-section .learning-index {
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+.learning-page-section .learning-photo-frame {
+  overflow: hidden;
+  background: var(--soft);
+}
+
+.learning-page-section .learning-photo-frame img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.learning-page-section .learning-photo-frame:hover img {
+  transform: scale(1.022);
+}
+
+/* Unified Architectural Exhibition Footer Nav (Prev / Next Work) */
+.project-footer-nav {
+  margin-top: clamp(56px, 8vw, 96px);
+  padding-top: 28px;
+  border-top: 1px solid var(--text);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-footer-nav a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+
+.project-footer-nav a:last-child {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.project-footer-nav a span {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.project-footer-nav a strong {
+  font-family: var(--display);
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 390;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.project-footer-nav a:hover {
+  border-bottom-color: var(--accent);
+}
+
+.project-footer-nav a:hover span,
+.project-footer-nav a:hover strong {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .project-footer-nav {
+    grid-template-columns: 1fr;
+  }
+  .project-footer-nav a:last-child {
+    text-align: left;
+    align-items: flex-start;
+  }
+}
+
 @media (max-width: 720px) {
   .structure-grid-inner {
     grid-template-columns: repeat(4, minmax(0, 1fr));

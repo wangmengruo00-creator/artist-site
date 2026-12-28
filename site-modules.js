@@ -607,6 +607,126 @@
     update();
   }
 
+  /* ---------------------------------------------------------
+   * 9. Subtle Tactile Soundscape Module (Web Audio, OFF by default)
+   * --------------------------------------------------------- */
+  let audioCtx = null;
+  let soundEnabled = false;
+
+  function ensureAudio() {
+    if (!audioCtx) {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) audioCtx = new Ctx();
+    }
+    if (audioCtx && audioCtx.state === "suspended") {
+      audioCtx.resume().catch(() => {});
+    }
+    return audioCtx;
+  }
+
+  function playSound(kind) {
+    if (!soundEnabled) return;
+    const ctx = ensureAudio();
+    if (!ctx) return;
+    const now = ctx.currentTime;
+
+    if (kind === "paper") {
+      const duration = 0.042;
+      const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * duration), ctx.sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < data.length; i++) {
+        const env = Math.sin((i / data.length) * Math.PI);
+        data[i] = (Math.random() * 2 - 1) * env * 0.12;
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      const filter = ctx.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = 1800;
+      filter.Q.value = 0.9;
+      const gain = ctx.createGain();
+      gain.gain.setValueAtTime(0.28, now);
+      src.connect(filter).connect(gain).connect(ctx.destination);
+      src.start(now);
+      return;
+    }
+
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = "sine";
+    if (kind === "tick") {
+      osc.frequency.setValueAtTime(980, now);
+      osc.frequency.exponentialRampToValueAtTime(520, now + 0.016);
+      gain.gain.setValueAtTime(0.028, now);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.018);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.02);
+    } else {
+      osc.frequency.setValueAtTime(640, now);
+      osc.frequency.exponentialRampToValueAtTime(420, now + 0.024);
+      gain.gain.setValueAtTime(0.036, now);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.026);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.028);
+    }
+  }
+
+  function initTactileSound() {
+    const nav = document.querySelector(".site-header .nav, .landing-header .landing-nav");
+    if (!nav) return;
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "sound-toggle-btn";
+    btn.setAttribute("aria-pressed", "false");
+
+    const updateLabel = () => {
+      btn.setAttribute("aria-pressed", String(soundEnabled));
+      btn.classList.toggle("is-on", soundEnabled);
+      btn.innerHTML = `<span class="structure-dot" aria-hidden="true"></span><span>${isZh() ? "声音" : "Sound"}</span>`;
+    };
+
+    try {
+      soundEnabled = sessionStorage.getItem("mw-sound-mode") === "1";
+    } catch (_) {
+      soundEnabled = false;
+    }
+    updateLabel();
+    nav.appendChild(btn);
+
+    btn.addEventListener("click", () => {
+      soundEnabled = !soundEnabled;
+      try {
+        sessionStorage.setItem("mw-sound-mode", soundEnabled ? "1" : "0");
+      } catch (_) {}
+      updateLabel();
+      if (soundEnabled) {
+        ensureAudio();
+        playSound("click");
+      }
+    });
+
+    // Bind subtle tactile cues across existing interactive modules
+    document.addEventListener("pointerdown", (e) => {
+      if (!soundEnabled) return;
+      if (e.target.closest(".studio-table-card")) playSound("paper");
+      else if (e.target.closest(".works-mode-btn, .structure-toggle-btn, .site-lightbox-nav, .site-lightbox-close, .lightbox-zoomable")) {
+        playSound("click");
+      }
+    });
+
+    document.querySelectorAll(".research-index-row").forEach((row) => {
+      row.addEventListener("pointerenter", () => playSound("tick"));
+    });
+
+    new MutationObserver(updateLabel).observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["lang"],
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initLightbox();
     initCopyEmail();
@@ -615,5 +735,6 @@
     initKineticResearchIndex();
     initStructureMode();
     initBindingThread();
+    initTactileSound();
   });
 })();
