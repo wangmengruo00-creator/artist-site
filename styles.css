@@ -11928,6 +11928,634 @@ html.is-structure-mode .research-index-row[data-struct-spec]::after {
   }
 }
 
+/* =========================================================
+ * Project 01 Polish: Skin of Writing — Swiss Monograph Axis
+ * ========================================================= */
+.skin-project .skin-heading {
+  margin: 0 0 clamp(36px, 5vw, 60px);
+  padding: 0;
+  border-left: 0;
+  max-width: 760px;
+}
+
+.skin-project .skin-heading::before {
+  display: none;
+}
+
+.skin-project .skin-heading h1 {
+  margin: 10px 0 8px;
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 340;
+  letter-spacing: -0.034em;
+  line-height: 1.02;
+}
+
+.skin-project .skin-english-title {
+  margin: 0 0 12px;
+  font-size: clamp(16px, 1.6vw, 20px);
+  font-weight: 380;
+  color: var(--muted);
+}
+
+.skin-project .skin-project-meta {
+  margin: 0 0 18px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.skin-project .skin-project-summary {
+  max-width: 58ch;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: var(--text);
+}
+
+.skin-project .skin-hero {
+  margin: 0 0 clamp(40px, 5.5vw, 64px);
+  max-width: 100%;
+  width: 100%;
+}
+
+.skin-project .skin-hero .skin-image-slot-hero {
+  width: 100%;
+  max-width: 960px;
+  margin-left: 0;
+}
+
+.skin-project .skin-experiment-nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0 0 clamp(32px, 4vw, 48px);
+  padding: 22px 0;
+  border: 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--line);
+}
+
+.skin-project .skin-experiment-door {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  transition: transform 0.25s ease;
+}
+
+.skin-project .skin-experiment-door:hover {
+  transform: translateY(-2px);
+  background: transparent;
+}
+
+.skin-project .skin-experiment-index {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.skin-project .skin-experiment-door strong {
+  font-family: var(--display);
+  font-size: clamp(18px, 1.7vw, 22px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.skin-project .skin-experiment-door small {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.skin-project .skin-experiment-door em {
+  margin-top: 6px;
+  align-self: flex-start;
+  text-align: left;
+  font-style: normal;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.skin-project .skin-experiment-door b {
+  display: none;
+}
+
+.skin-project .skin-chapter-status {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skin-project .skin-gen-mirror {
+  margin-top: clamp(32px, 5vw, 56px);
+  padding: clamp(44px, 6vw, 76px) 0;
+  border-top: 1px solid var(--accent);
+  border-bottom: 1px solid var(--line);
+}
+
+.skin-project .skin-gen-mirror h3 {
+  max-width: 24ch;
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 340;
+  letter-spacing: -0.025em;
+  line-height: 1.24;
+}
+
+@media (max-width: 820px) {
+  .skin-project .skin-experiment-nav {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* =========================================================
+ * Swiss Architectural Information Diagrams (Skin of Writing)
+ * ========================================================= */
+.skin-diagram {
+  margin: clamp(28px, 4vw, 48px) 0;
+  padding: clamp(20px, 3vw, 30px) 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--line);
+}
+
+.skin-diagram-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+  margin-bottom: 22px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.skin-diagram-head span:first-child {
+  color: var(--accent);
+}
+
+/* Diagram 01: Research Arc */
+.skin-arc-flow {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: 14px;
+}
+
+.skin-arc-node {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skin-arc-step {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.skin-arc-node strong {
+  font-size: 17px;
+  font-weight: 430;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.skin-arc-node p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 1.58;
+  color: var(--muted);
+}
+
+.skin-arc-arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--muted);
+  padding: 0 2px;
+}
+
+.skin-arc-arrow span {
+  font-size: 9.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.skin-arc-return {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+}
+
+.skin-arc-return svg {
+  width: 100%;
+  height: 30px;
+}
+
+.skin-arc-return span {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+/* Diagram 02: Surface Threshold Cross-Section */
+.skin-threshold-layer {
+  display: grid;
+  grid-template-columns: minmax(180px, 240px) minmax(0, 1fr);
+  gap: 12px 28px;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.skin-threshold-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.skin-threshold-label span {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+  color: var(--muted);
+}
+
+.skin-threshold-label strong {
+  font-size: 15px;
+  font-weight: 430;
+  color: var(--text);
+}
+
+.skin-threshold-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skin-threshold-layer.is-above .skin-threshold-tags span {
+  padding: 5px 11px;
+  border: 1px solid var(--text);
+  background: rgba(255, 255, 255, 0.36);
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text);
+}
+
+.skin-threshold-layer.is-below .skin-threshold-tags span {
+  padding: 5px 11px;
+  border: 1px dashed rgba(24, 24, 23, 0.34);
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.skin-threshold-cut {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.skin-threshold-cut::before,
+.skin-threshold-cut::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--accent);
+}
+
+.skin-threshold-cut span {
+  padding: 0 14px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+/* Diagram 03: Misreading Spectrum Matrix */
+.skin-matrix-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.skin-matrix-row {
+  display: grid;
+  grid-template-columns: 160px 1fr 1fr 170px;
+  gap: 14px 22px;
+  align-items: center;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.skin-matrix-id {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.skin-matrix-id strong {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent);
+}
+
+.skin-matrix-id span {
+  font-size: 14px;
+  font-weight: 430;
+  color: var(--text);
+}
+
+.skin-matrix-col em {
+  display: block;
+  font-style: normal;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+
+.skin-matrix-col p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.skin-matrix-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.skin-matrix-bars > div {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  align-items: center;
+  gap: 8px;
+}
+
+.skin-matrix-bars span {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.skin-matrix-bars i {
+  display: block;
+  height: 5px;
+  background: var(--text);
+}
+
+.skin-matrix-bars .is-diverged i {
+  background: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .skin-arc-flow {
+    grid-template-columns: 1fr;
+  }
+  .skin-arc-arrow {
+    flex-direction: row;
+    padding: 2px 0;
+  }
+  .skin-arc-return svg {
+    display: none;
+  }
+  .skin-threshold-layer {
+    grid-template-columns: 1fr;
+  }
+  .skin-matrix-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+/* =========================================================
+ * Project 02 (AFTER USE) & Project 03 (Three States of Order)
+ * Swiss Architectural Diagrams & Limestone / Vermilion Polish
+ * ========================================================= */
+.tickets-project .tickets-hero-copy h1 {
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 340;
+  letter-spacing: -0.034em;
+  line-height: 1.02;
+}
+
+.tickets-project .tickets-project-meta {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.au-funnel-steps {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.au-funnel-node {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.au-funnel-node.is-accent {
+  border-color: var(--accent);
+}
+
+.au-funnel-node strong {
+  font-family: var(--display);
+  font-size: clamp(26px, 2.8vw, 34px);
+  font-weight: 340;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--text);
+}
+
+.au-funnel-node.is-accent strong {
+  color: var(--accent);
+}
+
+.au-funnel-node span {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.au-funnel-node small {
+  margin-top: 2px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.au-funnel-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.tickets-project .tickets-surface-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+
+.tickets-project .tickets-surface-current,
+.tickets-project .tickets-surface-archive {
+  position: relative;
+  border: 0;
+  padding: 6px 24px 6px 0;
+  background: transparent;
+}
+
+.tickets-project .tickets-surface-archive b {
+  position: absolute;
+  top: 6px;
+  right: 0;
+  color: var(--accent);
+}
+
+.tickets-project .tickets-surface-current span,
+.tickets-project .tickets-surface-archive span {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Project 03: Three States of Order Diagram & Entry Bar */
+.order-diag-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.order-diag-col {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.26);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-diag-col.is-physical {
+  border-color: var(--accent);
+}
+
+.order-diag-kicker {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.order-diag-col.is-physical .order-diag-kicker {
+  color: var(--accent);
+}
+
+.order-diag-col strong {
+  font-size: 18px;
+  font-weight: 420;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.order-diag-col p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.order-diag-status {
+  margin-top: auto;
+  padding-top: 8px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.order-diag-col.is-physical .order-diag-status {
+  color: var(--accent);
+}
+
+.order-project .order-interactive-entry {
+  border: 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  padding: 18px 0;
+}
+
+.order-project .order-interactive-entry strong {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .au-funnel-steps {
+    grid-template-columns: 1fr;
+  }
+  .au-funnel-arrow {
+    padding: 2px 0;
+    transform: rotate(90deg);
+  }
+  .tickets-project .tickets-surface-nav,
+  .order-diag-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 720px) {
   .structure-grid-inner {
     grid-template-columns: repeat(4, minmax(0, 1fr));

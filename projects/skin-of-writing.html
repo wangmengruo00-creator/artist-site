@@ -8,9 +8,9 @@
       name="description"
       content="Skin of Writing grew from a calligraphy practice into a hand-bound artist book about bodily memory, discarded practice sheets, ink, paper, and time."
     >
-    <link rel="stylesheet" href="../styles.css?v=20261228-2">
+    <link rel="stylesheet" href="../styles.css?v=20261229-1">
     <link rel="stylesheet" href="../skin-temporal-reader.css?v=20261206-1">
-    <link rel="stylesheet" href="../skin-generative-study.css?v=20261217-6">
+    <link rel="stylesheet" href="../skin-generative-study.css?v=20261229-1">
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   </head>
   <body>
@@ -45,12 +45,39 @@
           </div>
         </figure>
 
-        <aside class="project-quick-read" aria-label="Project at a glance">
-          <div><span>Focus</span><p>How bodily memory persists in discarded practice sheets—and what happens when machines read or imagine those traces.</p></div>
-          <div><span>Experiment 01</span><p>A completed hand-bound artist book built from calligraphy practice paper, ink, and layered fragments.</p></div>
-          <div><span>Experiment 02–03</span><p>Static image analysis, overhead video comparison, and generative reconstruction tests.</p></div>
-          <div><span>Status</span><p>The book is complete; the machine reading and generative reconstruction studies remain bounded pilots.</p></div>
-        </aside>
+        <!-- Diagram 01: Project Research Arc -->
+        <figure class="skin-diagram skin-arc-diagram" aria-label="Skin of Writing research arc diagram">
+          <div class="skin-diagram-head">
+            <span>DIAGRAM 01 · RESEARCH ARC</span>
+            <span>FROM EMBODIED TRACE TO MACHINE AS MIRROR</span>
+          </div>
+          <div class="skin-arc-flow">
+            <div class="skin-arc-node">
+              <span class="skin-arc-step">01 · BODY &amp; BOOK</span>
+              <strong>Embodied Trace</strong>
+              <p>Hand leaves pressure, speed, and hesitation on discarded practice sheets.</p>
+            </div>
+            <div class="skin-arc-arrow" aria-hidden="true"><span>Static ink</span>→</div>
+            <div class="skin-arc-node">
+              <span class="skin-arc-step">02 · MACHINE READING</span>
+              <strong>Surface Extraction</strong>
+              <p>Algorithms measure contour and skeleton, but bodily time disappears.</p>
+            </div>
+            <div class="skin-arc-arrow" aria-hidden="true"><span>Missing gesture</span>→</div>
+            <div class="skin-arc-node">
+              <span class="skin-arc-step">03 · MACHINE IMAGINING</span>
+              <strong>Generative Reconstruction</strong>
+              <p>AI invents how the trace was made—matching appearance while misreading action.</p>
+            </div>
+          </div>
+          <div class="skin-arc-return" aria-hidden="true">
+            <svg viewBox="0 0 900 38" preserveAspectRatio="none">
+              <path d="M 780 4 L 780 24 L 120 24 L 120 6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+              <polyline points="114,12 120,5 126,12" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+            <span>MACHINE AS MIRROR — MISREADING RETURNS TO REVEAL THE ARTIST’S OWN HABITS</span>
+          </div>
+        </figure>
 
         <nav class="skin-experiment-nav" aria-label="Skin of Writing experiments">
           <a class="skin-experiment-door skin-experiment-door-book" href="#experiment-01">
@@ -298,6 +325,43 @@
               </p>
             </div>
           </div>
+
+          <!-- Diagram 02: Surface Threshold Cross-Section -->
+          <figure class="skin-diagram skin-threshold-diagram" aria-label="Static surface versus lost embodied time diagram">
+            <div class="skin-diagram-head">
+              <span>DIAGRAM 02 · EVIDENCE THRESHOLD</span>
+              <span>WHAT STATIC PIXELS CAPTURE VS. WHAT BODY TIME LEAVES OUT</span>
+            </div>
+            <div class="skin-threshold-layer is-above">
+              <div class="skin-threshold-label">
+                <span>ABOVE SURFACE</span>
+                <strong>Legible to Static Analysis</strong>
+              </div>
+              <div class="skin-threshold-tags">
+                <span>Contour &amp; Edge</span>
+                <span>Ink Density / Area</span>
+                <span>Topological Skeleton</span>
+                <span>Endpoints &amp; Junctions</span>
+                <span>Final Overlap</span>
+              </div>
+            </div>
+            <div class="skin-threshold-cut">
+              <span>SURFACE THRESHOLD · TIME FLATTENED INTO PAPER</span>
+            </div>
+            <div class="skin-threshold-layer is-below">
+              <div class="skin-threshold-label">
+                <span>BELOW SURFACE</span>
+                <strong>Lost Without Temporal Evidence</strong>
+              </div>
+              <div class="skin-threshold-tags">
+                <span>Stroke Direction</span>
+                <span>Brush Pressure &amp; Lift</span>
+                <span>Hesitation &amp; Pause</span>
+                <span>Retracing / Return</span>
+                <span>Rhythm &amp; Intent</span>
+              </div>
+            </div>
+          </figure>
 
           <div class="skin-machine-content">
             <details class="skin-p2-details">
@@ -836,6 +900,9 @@
                 <p class="skin-phase-one-provenance"><strong>Evidence note.</strong> Durations and static counts come from saved metadata. B/C time windows are manually encoded observations, not automatically detected events. The archived frame-change curve is not used here because its generation method cannot be recovered from the project record.</p>
               </section>
 
+              <details class="skin-p2-details">
+                <summary>Phase 2 · Staged evidence audit, 9-trial controlled pilot &amp; session setup +</summary>
+                <div class="skin-p2-details-body">
               <section class="skin-phase-two-method" aria-labelledby="skin-phase-two-method-title">
                 <header>
                   <div>
@@ -1055,6 +1122,8 @@
                 <h4 id="skin-phase-two-next-title">Can readers identify what each evidence layer supports—and what still remains uncertain?</h4>
                 <p>The nine-trial pilot is complete. The next protocol will ask independent readers to compare trace-only, trace-plus-video, and time-coded conditions while recording confidence and evidence attribution. Recruitment has not started, so no audience-response result is reported.</p>
               </aside>
+                </div>
+              </details>
             </section>
 
             <div class="skin-machine-status">
@@ -1150,6 +1219,43 @@
               </details>
             </div>
           </div>
+
+          <!-- Diagram 03: Experiment 03 Misreading Spectrum -->
+          <figure class="skin-diagram skin-misreading-diagram" aria-label="Comparison of visual similarity versus gesture fidelity across G01, G02, and G03">
+            <div class="skin-diagram-head">
+              <span>DIAGRAM 03 · MISREADING SPECTRUM</span>
+              <span>RESULT SIMILARITY VS. GESTURE FIDELITY</span>
+            </div>
+            <div class="skin-matrix-rows">
+              <div class="skin-matrix-row">
+                <div class="skin-matrix-id"><strong>G01</strong><span>Feeling the Brush</span></div>
+                <div class="skin-matrix-col"><em>Preserved</em><p>Perceived bristle movement &amp; stroke tension</p></div>
+                <div class="skin-matrix-col"><em>Altered</em><p>Spatial relation distorted; brush reads as a flat cutout</p></div>
+                <div class="skin-matrix-bars" aria-hidden="true">
+                  <div><span>Result</span><i style="width:82%"></i></div>
+                  <div class="is-diverged"><span>Gesture</span><i style="width:36%"></i></div>
+                </div>
+              </div>
+              <div class="skin-matrix-row">
+                <div class="skin-matrix-id"><strong>G02</strong><span>Writing in Reverse</span></div>
+                <div class="skin-matrix-col"><em>Preserved</em><p>Final mark closely resembles the artist’s own trace</p></div>
+                <div class="skin-matrix-col"><em>Altered</em><p>Stroke direction &amp; pressure changes move in reverse</p></div>
+                <div class="skin-matrix-bars" aria-hidden="true">
+                  <div><span>Result</span><i style="width:88%"></i></div>
+                  <div class="is-diverged"><span>Gesture</span><i style="width:22%"></i></div>
+                </div>
+              </div>
+              <div class="skin-matrix-row">
+                <div class="skin-matrix-id"><strong>G03</strong><span>A Different Past</span></div>
+                <div class="skin-matrix-col"><em>Preserved</em><p>Local color order partially inferred</p></div>
+                <div class="skin-matrix-col"><em>Altered</em><p>Constructs an entirely different writing history</p></div>
+                <div class="skin-matrix-bars" aria-hidden="true">
+                  <div><span>Result</span><i style="width:84%"></i></div>
+                  <div class="is-diverged"><span>Gesture</span><i style="width:28%"></i></div>
+                </div>
+              </div>
+            </div>
+          </figure>
 
           <section class="skin-gen-mirror" aria-labelledby="gen-mirror-title">
             <p class="eyebrow">Towards Machine as Mirror</p>
