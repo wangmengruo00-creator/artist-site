@@ -12912,6 +12912,77 @@ html.is-structure-mode .research-index-row[data-struct-spec]::after {
   }
 }
 
+/* =========================================================
+ * Final Site-Wide Unification: Foundations Archive (6 pages)
+ * & AFTER USE Subpages — Swiss Left Axis, Vermilion, Uncropped
+ * ========================================================= */
+.early-single-page .project-heading {
+  max-width: 720px;
+  margin: 0 0 clamp(32px, 4.5vw, 52px);
+  padding: 0;
+  border-left: 0;
+}
+
+.early-single-page .project-heading h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(34px, 4.2vw, 52px);
+  font-weight: 340;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+}
+
+.early-single-page .project-meta-line {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.early-single-page .early-work-plate,
+.early-single-page .project-figure {
+  margin: 0 0 40px;
+  max-width: 880px;
+}
+
+.early-single-page .early-work-plate img,
+.early-single-page .project-figure img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* AFTER USE Subpages (Experiments Register, Archive, Machine Reading) */
+.after-use-experiments-page,
+.archive-network-page,
+.machine-reading-page {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.after-use-experiments-page .aue-kicker,
+.after-use-experiments-page .aue-back:hover {
+  color: var(--accent);
+}
+
+.after-use-experiments-page .aue-filter.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #f6f3ec;
+}
+
+.after-use-experiments-page .aue-hero h1 {
+  font-family: var(--display);
+  font-weight: 340;
+  letter-spacing: -0.032em;
+}
+
+.archive-network-page .archive-topbar,
+.machine-reading-page .machine-reading-topbar {
+  background: rgba(234, 231, 224, 0.94);
+  border-bottom-color: var(--line);
+}
+
 @media (max-width: 900px) {
   .au-funnel-steps {
     grid-template-columns: 1fr;
