@@ -12542,6 +12542,376 @@ html.is-structure-mode .research-index-row[data-struct-spec]::after {
   color: var(--accent);
 }
 
+.order-correspondence-diagram .order-correspondence {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.order-correspondence-diagram .order-correspondence > div span {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Tighten Three States of Order into a strict 2-column Swiss Editorial Grid */
+.order-project .skin-section,
+.order-project .skin-intro {
+  padding-top: clamp(36px, 4.5vw, 52px);
+  padding-bottom: clamp(28px, 3.8vw, 44px);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.order-project .order-text-section,
+.order-project .order-framework-section,
+.order-project .order-making-section,
+.order-project .order-current-inquiry {
+  display: grid;
+  grid-template-columns: minmax(200px, 260px) minmax(0, 1fr);
+  column-gap: clamp(28px, 4.5vw, 56px);
+  row-gap: 24px;
+  align-items: start;
+}
+
+.order-project .order-text-section .skin-section-heading,
+.order-project .order-framework-section .skin-section-heading,
+.order-project .order-making-section .skin-section-heading,
+.order-project .order-current-inquiry .skin-section-heading {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+}
+
+.order-project .skin-section-heading .eyebrow {
+  color: var(--accent);
+  margin: 0;
+}
+
+.order-project .skin-section-heading h2 {
+  margin: 0;
+  font-size: clamp(16px, 1.45vw, 19px);
+  font-weight: 450;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.order-project .order-text-body {
+  grid-column: 2;
+  margin: 0;
+  max-width: 60ch;
+}
+
+.order-project .order-text-body p:first-child {
+  margin-top: 0;
+}
+
+.order-project .order-framework-section .skin-p2-details {
+  grid-column: 2;
+  margin: 0;
+}
+
+.order-project .order-sketchbook-grid,
+.order-project .order-correspondence-diagram,
+.order-project .order-process-strip,
+.order-project .order-material-grid {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* =========================================================
+ * Art-Book Editorial Layout System — Three States of Order
+ * ========================================================= */
+/* 1. Magazine Cover Spread Hero */
+.order-project .order-heading {
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(240px, 0.7fr);
+  column-gap: clamp(28px, 5vw, 72px);
+  row-gap: 10px;
+  align-items: end;
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--text);
+}
+
+.order-project .order-heading .eyebrow {
+  grid-column: 1 / -1;
+  margin: 0 0 6px;
+}
+
+.order-project .order-heading h1 {
+  grid-column: 1;
+  margin: 0;
+  font-size: clamp(44px, 6vw, 78px);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.94;
+}
+
+.order-project .order-heading .skin-english-title {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  margin: 4px 0 0;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.order-project .order-heading .skin-project-meta {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+  margin: 34px 0 0;
+}
+
+.order-project .order-heading .skin-project-summary {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: end;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.order-project .order-hero {
+  margin-bottom: 24px;
+}
+
+.order-project .order-hero .skin-image-slot-hero {
+  max-width: 760px;
+  width: 100%;
+  margin-left: 0;
+}
+
+.order-project .order-hero .skin-image-slot-hero img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+/* Compact 4-up Sketchbook & 3-up Process Strips — 100% Uncropped */
+.order-project .order-sketchbook-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.order-project .order-sketchbook-grid figure {
+  margin: 0;
+}
+
+.order-project .order-sketchbook-grid img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.order-project .order-sketchbook-grid figcaption,
+.order-project .order-process-strip figcaption {
+  font-size: 11.5px;
+  line-height: 1.45;
+  margin-top: 6px;
+}
+
+.order-project .order-process-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.order-project .order-process-strip figure {
+  margin: 0;
+}
+
+.order-project .order-process-strip img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 2. Compact Monograph Spreads (05 THE SERIES): A & B side-by-side, C full-width plinth — 100% Uncropped */
+.order-project .order-volumes-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-project .order-volume-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 28px;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+.order-project .order-volume {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.order-project .order-volume-main img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.order-project .order-volume:last-child {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  column-gap: clamp(24px, 4vw, 48px);
+  row-gap: 18px;
+  background: #e2ded5;
+  padding: clamp(22px, 3vw, 34px);
+  border-top: 1px solid var(--accent);
+}
+
+.order-project .order-volume:last-child .order-volume-main img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+
+.order-project .order-volume-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.order-project .order-volume-label .eyebrow {
+  color: var(--accent);
+  margin: 0;
+}
+
+.order-project .order-volume-label h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.5vw, 34px);
+  font-weight: 340;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.order-project .order-volume-source {
+  font-size: 13.5px;
+  font-weight: 450;
+  color: var(--text);
+  margin: 4px 0 0;
+}
+
+.order-project .order-volume-label > p:last-child {
+  font-size: 13px;
+  line-height: 1.58;
+  color: var(--muted);
+  margin: 0;
+}
+
+.order-project .order-reading-study {
+  grid-column: 1 / -1;
+  margin: 4px 0 0;
+}
+
+/* 3. Compact Asymmetric Editorial Plate Grid (06 MATERIAL READING) — 100% Uncropped */
+.order-project .order-material-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+  width: 100%;
+  max-width: 100%;
+  align-items: start;
+}
+
+.order-project .order-material-grid .order-material-main {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-project .order-material-grid .order-material-main img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.order-project .order-material-grid > figure:not(.order-material-main) {
+  grid-column: 2;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-project .order-material-grid > figure:not(.order-material-main) img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.order-project .order-material-grid figcaption {
+  font-size: 11px;
+  line-height: 1.35;
+  margin-top: 5px;
+}
+
+@media (max-width: 820px) {
+  .order-project .order-heading,
+  .order-project .order-volume-list,
+  .order-project .order-volume:last-child,
+  .order-project .order-material-grid,
+  .order-project .order-sketchbook-grid,
+  .order-project .order-process-strip {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .order-project .order-material-grid .order-material-main img,
+  .order-project .order-material-grid > figure:not(.order-material-main) img {
+    height: auto;
+  }
+  .order-project .order-heading .skin-english-title,
+  .order-project .order-heading .skin-project-meta,
+  .order-project .order-heading .skin-project-summary,
+  .order-project .order-material-grid .order-material-main,
+  .order-project .order-material-grid > figure:not(.order-material-main) {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 6px;
+  }
+  .order-project .order-text-section,
+  .order-project .order-framework-section,
+  .order-project .order-making-section,
+  .order-project .order-current-inquiry {
+    grid-template-columns: 1fr;
+    row-gap: 16px;
+  }
+  .order-project .order-text-body,
+  .order-project .order-framework-section .skin-p2-details {
+    grid-column: 1;
+  }
+}
+
 @media (max-width: 900px) {
   .au-funnel-steps {
     grid-template-columns: 1fr;

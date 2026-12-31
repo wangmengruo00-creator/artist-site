@@ -1492,8 +1492,8 @@
         --faint: rgba(222, 214, 203, 0.54);
         --line: rgba(222, 214, 203, 0.13);
         --panel: rgba(15, 15, 15, 0.97);
-        --accent: #c45c26;
-        --accent-soft: rgba(196, 92, 38, 0.16);
+        --accent: #c75b3d;
+        --accent-soft: rgba(199, 91, 61, 0.16);
         --ease-out: cubic-bezier(0.37, 0.16, 0.12, 1);
         --ease-hover: cubic-bezier(0.52, 0.08, 0.18, 1);
       }
@@ -1780,7 +1780,7 @@
       }
 
       .force-mix article:nth-child(1) h3 { color: rgba(222, 214, 203, 0.94); }
-      .force-mix article:nth-child(2) h3 { color: #d9824b; }
+      .force-mix article:nth-child(2) h3 { color: #d97c60; }
       .force-mix article:nth-child(3) h3 { color: #e0a56e; }
 
       .proposal-label span:first-child { color: var(--accent); }
@@ -1888,6 +1888,180 @@
       .boundary-list strong { margin-top: 7px; }
 
       .status-row .status.status-current,
+      /* Darkroom Swiss Architectural Diagrams (02 / 03 / 06) */
+      .tm-diagram {
+        margin: 22px 0 26px;
+        padding: 18px 0;
+        border-top: 1px solid rgba(235, 234, 227, 0.24);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .tm-diagram-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 6px 16px;
+        margin-bottom: 16px;
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+
+      .tm-diagram-head span:first-child { color: var(--accent); }
+
+      .tm-compare-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+
+      .tm-compare-box {
+        padding: 14px 16px;
+        border: 1px solid var(--line);
+        background: rgba(235, 234, 227, 0.025);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .tm-compare-box.is-field {
+        border-color: rgba(199, 91, 61, 0.55);
+      }
+
+      .tm-compare-kicker {
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+
+      .tm-compare-box.is-field .tm-compare-kicker { color: var(--accent); }
+
+      .tm-linear-chain {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 14px 0;
+        font-family: var(--mono);
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .tm-linear-chain span {
+        padding: 4px 8px;
+        border: 1px dashed rgba(235, 234, 227, 0.25);
+      }
+
+      .tm-coexist-svg {
+        width: 100%;
+        height: 68px;
+        display: block;
+      }
+
+      .tm-compare-note {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--faint);
+      }
+
+      .tm-gesture-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .tm-gesture-cell {
+        padding: 12px;
+        border: 1px solid var(--line);
+        background: rgba(235, 234, 227, 0.025);
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+
+      .tm-gesture-cell strong {
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+      }
+
+      .tm-gesture-cell span {
+        font-size: 12.5px;
+        color: var(--paper);
+      }
+
+      .tm-gesture-cell small {
+        font-size: 11.5px;
+        line-height: 1.45;
+        color: var(--faint);
+      }
+
+      .tm-roadmap {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+      }
+
+      .tm-road-step {
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+      }
+
+      .tm-road-step::before {
+        content: "";
+        position: absolute;
+        top: -4px;
+        left: 0;
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        border: 1px solid var(--faint);
+        background: var(--ink);
+      }
+
+      .tm-road-step.is-done {
+        border-top-color: var(--accent);
+      }
+
+      .tm-road-step.is-done::before {
+        border-color: var(--accent);
+        background: var(--accent);
+      }
+
+      .tm-road-step small {
+        font-family: var(--mono);
+        font-size: 9.5px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: var(--faint);
+      }
+
+      .tm-road-step.is-done small { color: var(--accent); }
+
+      .tm-road-step strong {
+        font-size: 12px;
+        font-weight: 450;
+        color: var(--paper);
+      }
+
+      @media (max-width: 760px) {
+        .tm-compare-grid,
+        .tm-gesture-grid,
+        .tm-roadmap {
+          grid-template-columns: 1fr;
+        }
+      }
+
       .status-row .status.status-complete { color: var(--accent); }
 
       .status-row .status.status-experimental,
@@ -2099,6 +2273,37 @@
             <h2>Weight, Friction and Play appear together, overlap, and return.</h2>
             <p class="section-lead">Nietzsche describes three successive transformations. I kept the three figures, but changed their relationship. In the field, weight, friction and play can appear together, overlap, and return.</p>
 
+            <figure class="tm-diagram" aria-label="Nietzsche linear sequence versus coexisting field diagram">
+              <div class="tm-diagram-head">
+                <span>DIAGRAM 01 · STRUCTURAL SHIFT</span>
+                <span>LINEAR STAGES → COEXISTING FIELD</span>
+              </div>
+              <div class="tm-compare-grid">
+                <div class="tm-compare-box">
+                  <span class="tm-compare-kicker">Nietzsche · Linear Sequence</span>
+                  <div class="tm-linear-chain" aria-hidden="true">
+                    <span>CAMEL</span><i>→</i><span>LION</span><i>→</i><span>CHILD</span>
+                  </div>
+                  <p class="tm-compare-note">Successive transformation from one stage to the next.</p>
+                </div>
+                <div class="tm-compare-box is-field">
+                  <span class="tm-compare-kicker">This Field · Coexisting Forces</span>
+                  <svg class="tm-coexist-svg" viewBox="0 0 260 68" aria-hidden="true">
+                    <line x1="44" y1="50" x2="130" y2="16" stroke="rgba(199,91,61,0.75)" stroke-width="1.2"/>
+                    <line x1="130" y1="16" x2="216" y2="50" stroke="rgba(199,91,61,0.75)" stroke-width="1.2"/>
+                    <line x1="44" y1="50" x2="216" y2="50" stroke="rgba(199,91,61,0.75)" stroke-width="1.2" stroke-dasharray="3 3"/>
+                    <circle cx="44" cy="50" r="3.5" fill="#c75b3d"/>
+                    <circle cx="130" cy="16" r="3.5" fill="#c75b3d"/>
+                    <circle cx="216" cy="50" r="3.5" fill="#c75b3d"/>
+                    <text x="130" y="10" text-anchor="middle" fill="#ebeae3" font-size="9" font-family="monospace">FRICTION</text>
+                    <text x="44" y="64" text-anchor="middle" fill="#ebeae3" font-size="9" font-family="monospace">WEIGHT</text>
+                    <text x="216" y="64" text-anchor="middle" fill="#ebeae3" font-size="9" font-family="monospace">PLAY</text>
+                  </svg>
+                  <p class="tm-compare-note">Overlap, return, and dissolve without labelling the viewer.</p>
+                </div>
+              </div>
+            </figure>
+
             <div class="force-mix" aria-label="Three coexisting forces">
               <article><small>Camel · 骆驼</small><h3>Weight</h3><p>Accumulation, lingering, and deepening along a familiar path.</p></article>
               <article><small>Lion · 狮子</small><h3>Friction</h3><p>Interruption, directional shift, and brief local rupture.</p></article>
@@ -2112,18 +2317,17 @@
               </div>
             </div>
 
-            <div class="process-evolution" aria-label="Visual development from particles to mouse trace and camera presence">
-              <canvas data-process-evolution-canvas aria-hidden="true"></canvas>
-              <div class="evolution-labels">
-                <div><small>01 / Initial state</small><strong>Particles</strong><span>Matter in continuous transition.</span></div>
-                <div><small>02 / Direction enters</small><strong>Mouse trace</strong><span>Intentional movement gives the field a local path.</span></div>
-                <div><small>03 / Atmosphere enters</small><strong>Camera input</strong><span>Coarse brightness and motion differences shift global pressure.</span></div>
-              </div>
-            </div>
-            <p class="evolution-caption"><span>Visual development / not three metamorphosis stages</span><span>Particle state → directional input → atmospheric input</span></p>
-
             <details class="technical-note">
-              <summary>Operational model, rule table &amp; research cycle</summary>
+              <summary>Visual development, operational rules &amp; research cycle</summary>
+              <div class="process-evolution" aria-label="Visual development from particles to mouse trace and camera presence">
+                <canvas data-process-evolution-canvas aria-hidden="true"></canvas>
+                <div class="evolution-labels">
+                  <div><small>01 / Initial state</small><strong>Particles</strong><span>Matter in continuous transition.</span></div>
+                  <div><small>02 / Direction enters</small><strong>Mouse trace</strong><span>Intentional movement gives the field a local path.</span></div>
+                  <div><small>03 / Atmosphere enters</small><strong>Camera input</strong><span>Coarse brightness and motion differences shift global pressure.</span></div>
+                </div>
+              </div>
+              <p class="evolution-caption"><span>Visual development / not three metamorphosis stages</span><span>Particle state → directional input → atmospheric input</span></p>
               <div class="logic-block" aria-label="Rule evidence">
                 <span class="logic-heading">Interaction rules / input → state change → visible consequence</span>
                 <div class="rule-evidence-table" role="table" aria-label="Interaction rules for the live field">
@@ -2172,6 +2376,19 @@
             <h2>What happens when I move, pause, and return?</h2>
             <p class="section-lead">As I move the pointer, particles gather along its path. When I stop, a small concentration remains for a moment before dispersing. Returning to the same area changes what is already there.</p>
 
+            <figure class="tm-diagram" aria-label="Gesture to field response architecture">
+              <div class="tm-diagram-head">
+                <span>DIAGRAM 02 · GESTURE → FIELD RESPONSE</span>
+                <span>INPUT BEHAVIOR TO VISIBLE TRACE</span>
+              </div>
+              <div class="tm-gesture-grid">
+                <div class="tm-gesture-cell"><strong>01 / MOVE</strong><span>Trace extends</span><small>Speed modulates line width and wake.</small></div>
+                <div class="tm-gesture-cell"><strong>02 / PAUSE</strong><span>Local residue</span><small>Stillness holds briefly, then diffuses.</small></div>
+                <div class="tm-gesture-cell"><strong>03 / RETURN</strong><span>Weight builds</span><small>Revisited paths thicken and stay longer.</small></div>
+                <div class="tm-gesture-cell"><strong>04 / TURN</strong><span>Local rupture</span><small>Abrupt shifts briefly break continuity.</small></div>
+              </div>
+            </figure>
+
             <div class="logic-block" aria-label="Field experiments">
               <span class="logic-heading">Three ways of entering the field</span>
               <div class="field-experiments">
@@ -2181,27 +2398,30 @@
               </div>
             </div>
 
-            <div class="logic-block" aria-label="Input distinction">
-              <span class="logic-heading">Mouse and camera / two kinds of input</span>
-              <div class="prototype-lines">
-                <article>
-                  <small>Mouse / intentional movement</small>
-                  <h3>Precise, directional, trace-making</h3>
-                  <p>Movement establishes direction and fine trace. Repetition builds local density; abrupt changes introduce friction; exploratory paths open unused space.</p>
-                </article>
-                <article>
-                  <small>Optional camera / brightness &amp; motion</small>
-                  <h3>Coarse frame difference</h3>
-                  <p>When enabled, low-resolution (48 × 36) luminance differences detect coarse motion and brightness shifts in the camera frame. It detects frame-level change rather than confirming human presence.</p>
-                </article>
-              </div>
-              <div class="narrative-block">
-                <small>Reflection on camera intensity</small>
-                <div>
-                  <p>In the current test, larger changes in the camera frame intensify bright points and can produce an expansive burst. That response still feels too strong for the quieter logic of the field, so the next pass will test softer global pressure and breathing instead.</p>
+            <details class="technical-note">
+              <summary>Mouse &amp; optional camera input details</summary>
+              <div class="logic-block" aria-label="Input distinction">
+                <span class="logic-heading">Mouse and camera / two kinds of input</span>
+                <div class="prototype-lines">
+                  <article>
+                    <small>Mouse / intentional movement</small>
+                    <h3>Precise, directional, trace-making</h3>
+                    <p>Movement establishes direction and fine trace. Repetition builds local density; abrupt changes introduce friction; exploratory paths open unused space.</p>
+                  </article>
+                  <article>
+                    <small>Optional camera / brightness &amp; motion</small>
+                    <h3>Coarse frame difference</h3>
+                    <p>When enabled, low-resolution (48 × 36) luminance differences detect coarse motion and brightness shifts in the camera frame. It detects frame-level change rather than confirming human presence.</p>
+                  </article>
+                </div>
+                <div class="narrative-block">
+                  <small>Reflection on camera intensity</small>
+                  <div>
+                    <p>In the current test, larger changes in the camera frame intensify bright points and can produce an expansive burst. That response still feels too strong for the quieter logic of the field, so the next pass will test softer global pressure and breathing instead.</p>
+                  </div>
                 </div>
               </div>
-            </div>
+            </details>
 
             <details class="technical-note live-analysis-disclosure">
               <summary>Live trace readout &amp; V1 calibration reference</summary>
@@ -2283,6 +2503,8 @@
 
             <div class="evidence-note"><strong>Evidence boundary</strong><span>Author-led prototype demonstration and calibration record. These images show the interaction situation and temporal change; they are not participant findings or evidence of psychological transformation.</span></div>
 
+            <details class="technical-note prototype-archive">
+              <summary>Prototype status table, Cardputer lineage &amp; scale comparison</summary>
             <div class="status-table" aria-label="Prototype status table">
               <div class="status-row head"><span>Prototype</span><span>Role in the research</span><span>Status</span></div>
               <div class="status-row"><strong>Web Field</strong><p>Hand-scale test of movement, stillness, repetition and residue.</p><span class="status status-current">Working prototype</span></div>
@@ -2293,9 +2515,6 @@
               <div class="status-row"><strong>Participant observation</strong><p>Small first study used to revise rules before technical integration.</p><span class="status status-planned">Planned / 6–8 people</span></div>
               <div class="status-row"><strong>Spatial integration</strong><p>Cardputer connection and body-scale installation remain future research directions.</p><span class="status status-proposed">Proposed / not implemented</span></div>
             </div>
-
-            <details class="technical-note prototype-archive">
-              <summary>Earlier prototype archive / Cardputer lineage and scale comparison</summary>
             <div class="logic-block">
               <span class="logic-heading">Current comparative framework / not the original chronology</span>
               <div class="scale-chain">
@@ -2452,6 +2671,24 @@
             <h2>First verify V2; then observe how people perceive the field.</h2>
             <p class="section-lead">In V1, several different gestures produced the same maximum Play value. I revised the mapping to reduce this saturation. The revised version still needs to be tested across the same gestures before beginning the 6–8 person observation study.</p>
 
+            <figure class="tm-diagram" aria-label="Research verification roadmap">
+              <div class="tm-diagram-head">
+                <span>DIAGRAM 03 · RESEARCH ROADMAP</span>
+                <span>VERIFIED VS. PENDING STAGES</span>
+              </div>
+              <div class="tm-roadmap">
+                <div class="tm-road-step is-done"><small>01 · Done</small><strong>V1 Calibration</strong></div>
+                <div class="tm-road-step is-done"><small>02 · Done</small><strong>V2 Revised</strong></div>
+                <div class="tm-road-step"><small>03 · Next</small><strong>V2 Verify</strong></div>
+                <div class="tm-road-step"><small>04 · Planned</small><strong>6–8 Study</strong></div>
+                <div class="tm-road-step"><small>05 · Proposed</small><strong>Spatial Field</strong></div>
+              </div>
+            </figure>
+
+            <div class="proposal-label"><span>Study status</span><span>System calibration completed with one operator; participant study not yet conducted. The proposed 6–8 person pilot is exploratory and qualitative.</span></div>
+
+            <details class="technical-note">
+              <summary>Full calibration records, study design &amp; 5-step protocol</summary>
             <div class="status-table" aria-label="Research stage status">
               <div class="status-row head"><span>Stage</span><span>Scope</span><span>Status</span></div>
               <div class="status-row"><strong>V1 author calibration</strong><p>Six controlled P01 actions tested against the initial rule set.</p><span class="status status-complete">Completed</span></div>
@@ -2487,8 +2724,7 @@
               <article><div><strong>4. Compare language with rules</strong><p>Check where participants’ descriptions align with or diverge from accumulation, rupture and opening.</p></div></article>
               <article><div><strong>5. Test hardware &amp; spatial extension</strong><p>Prototype the local Cardputer entry:ready threshold and evaluate body-scale projection.</p></div></article>
             </div>
-
-            <div class="proposal-label"><span>Study status</span><span>System calibration completed with one operator; participant study not yet conducted. The proposed 6–8 person pilot is exploratory and qualitative. It can guide iteration but cannot establish universal psychological meanings or prove the philosophical model.</span></div>
+            </details>
 
                         <section class="study-panel" data-study-panel hidden aria-label="Controlled comparison study mode">
               <div class="study-panel-header">
@@ -2959,6 +3195,6 @@
     <script src="three-metamorphoses-research-visuals.js?v=20260808-1"></script>
     <script src="three-metamorphoses-study.js?v=20261218-1"></script>
     <script src="three-metamorphoses-video.js?v=20261005-1"></script>
-    <script src="language.js?v=20261226-1"></script>
+    <script src="language.js?v=20261230-1"></script>
   </body>
 </html>

@@ -7,7 +7,11 @@
    * 1. Gallery Lightbox Module (click-to-zoom on artwork plates)
    * --------------------------------------------------------- */
   function initLightbox() {
-    if (document.body.classList.contains("landing-page") || document.body.classList.contains("works-index-page")) {
+    if (
+      document.body.classList.contains("landing-page") ||
+      document.body.classList.contains("works-index-page") ||
+      document.querySelector(".order-sketchbook-lightbox")
+    ) {
       return;
     }
 
